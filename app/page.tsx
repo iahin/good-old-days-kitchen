@@ -1,12 +1,15 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useLanguage } from "@/lib/i18n";
+import heroPhoto from "@/public/images/serving-hero.jpg";
 import { SITE } from "@/lib/site-data";
 import { SectionHeading } from "@/components/SectionHeading";
 import { ServiceCard } from "@/components/ServiceCard";
 import { DishCard } from "@/components/DishCard";
 import { CtaBanner } from "@/components/CtaBanner";
+import { DISH_IMAGES } from "@/lib/dish-images";
 import {
   TrayIcon,
   BoxIcon,
@@ -61,6 +64,19 @@ export default function Home() {
               </a>
             </div>
           </div>
+
+          <div className="relative mx-auto mt-14 max-w-4xl overflow-hidden rounded-3xl shadow-[0_20px_50px_-20px_rgba(142,42,36,0.45)]">
+            <div className="relative aspect-[9/7] w-full">
+              <Image
+                src={heroPhoto}
+                alt="A guest being served a full plate at a Good Old Days buffet"
+                fill
+                preload
+                sizes="(min-width: 1024px) 56rem, 100vw"
+                className="object-cover"
+              />
+            </div>
+          </div>
         </div>
       </section>
 
@@ -93,7 +109,7 @@ export default function Home() {
         />
         <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {featuredDishes.map((dish, i) => (
-            <DishCard key={dish.name} {...dish} index={i} />
+            <DishCard key={dish.name} {...dish} image={DISH_IMAGES[i]} index={i} />
           ))}
         </div>
         <div className="mt-8 text-center">

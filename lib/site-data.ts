@@ -7,6 +7,6 @@ export const SITE = {
     encodeURIComponent("Hi Good Old Days! I'd like to ask about catering for an event."),
   email: "goodolddays.fcs@gmail.com",
   emailLink: "mailto:goodolddays.fcs@gmail.com",
-  // TODO: replace with the real Facebook page URL — not guessed, left unset on purpose.
+  // TODO: replace with the real Facebook page URL - not guessed, left unset on purpose.
   facebookLink: "",
 };

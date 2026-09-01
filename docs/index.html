@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Good Old Days by Jason's Kitchen &mdash; Design Preview</title>
+<meta name="description" content="Non-functional design preview of the Good Old Days by Jason's Kitchen catering site." />
+<meta name="robots" content="noindex" />
+<link rel="icon" href="images/logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          cream: "#fbf3e6",
+          paper: "#fffdf9",
+          maroon: "#8e2a24",
+          "maroon-dark": "#6b1f1b",
+          amber: "#d97a2a",
+          "amber-light": "#f3c98a",
+          ink: "#2b2117",
+          "ink-soft": "#6b5d4f",
+          line: "#ead9c2",
+        },
+        fontFamily: {
+          display: ["Fraunces", "serif"],
+          sans: ["Inter", "sans-serif"],
+        },
+      },
+    },
+  };
+</script>
+<style>
+  body { background: #fbf3e6; color: #2b2117; }
+  .font-display { font-family: "Fraunces", serif; }
+  .bg-arch-pattern {
+    background-image: radial-gradient(circle at 1px 1px, #ead9c2 1px, transparent 0);
+    background-size: 22px 22px;
+  }
+  [data-inert] { cursor: default; }
+</style>
+</head>
+<body class="font-sans antialiased">
+
+  <!-- Demo notice -->
+  <div class="bg-ink px-5 py-2.5 text-center text-xs font-medium text-cream sm:text-sm">
+    Design preview only &mdash; this page is a non-functional replica for demo purposes. The real ordering cart lives on the live site.
+  </div>
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 border-b border-line bg-cream/90 backdrop-blur">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-3 sm:px-8">
+      <a href="#top" class="group flex items-center gap-2.5">
+        <span class="relative h-10 w-10 shrink-0 overflow-hidden rounded-full shadow-sm">
+          <img src="images/logo.png" alt="" class="h-full w-full object-cover" />
+        </span>
+        <span class="leading-tight">
+          <span class="block font-display text-lg font-semibold tracking-tight text-maroon">Good Old Days</span>
+          <span class="block text-[11px] font-medium uppercase tracking-[0.18em] text-amber">by Jason's Kitchen</span>
+        </span>
+      </a>
+
+      <nav class="hidden items-center gap-7 md:flex">
+        <a href="#top" class="text-sm font-medium text-ink-soft transition-colors hover:text-maroon">Home</a>
+        <a href="#menu" class="text-sm font-medium text-ink-soft transition-colors hover:text-maroon">Menu</a>
+        <a href="#about" class="text-sm font-medium text-ink-soft transition-colors hover:text-maroon">About</a>
+        <a href="#contact" class="text-sm font-medium text-ink-soft transition-colors hover:text-maroon">Contact</a>
+      </nav>
+
+      <div class="hidden items-center gap-3 md:flex">
+        <div class="flex items-center gap-1 rounded-full border border-line bg-paper p-1 text-xs font-semibold" data-inert>
+          <span class="rounded-full bg-maroon px-2.5 py-1 text-cream">EN</span>
+          <span class="px-2.5 py-1 text-ink-soft">TL</span>
+          <span class="px-2.5 py-1 text-ink-soft">PAM</span>
+        </div>
+        <a href="https://wa.me/639382142520" target="_blank" rel="noopener noreferrer" class="rounded-full bg-maroon px-4 py-2 text-sm font-semibold text-cream shadow-sm transition-colors hover:bg-maroon-dark">Message Us</a>
+      </div>
+    </div>
+  </header>
+
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden">
+    <div class="pointer-events-none absolute inset-0 bg-arch-pattern opacity-40"></div>
+    <div class="relative mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-28">
+      <div class="mx-auto max-w-2xl text-center">
+        <span class="inline-flex items-center rounded-full border border-amber/40 bg-paper px-3 py-1 text-xs font-semibold uppercase tracking-[0.16em] text-amber">Pampanga-Based Catering</span>
+        <h1 class="mt-5 text-balance font-display text-4xl font-semibold leading-tight tracking-tight text-maroon sm:text-5xl">Filipino comfort food, served the generous way</h1>
+        <p class="mt-5 font-display text-xl italic text-ink">&ldquo;Because we believe in serving generously&rdquo;</p>
+        <p class="mt-5 leading-relaxed text-ink-soft">From family reunions to corporate lunches, Good Old Days by Jason's Kitchen brings home-style Kapampangan and Filipino dishes to your table - full trays, full plates, full hearts.</p>
+        <div class="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
+          <a href="#menu" class="w-full rounded-full bg-maroon px-6 py-3 text-center text-sm font-semibold text-cream shadow-sm transition-colors hover:bg-maroon-dark sm:w-auto">See Our Dishes</a>
+          <a href="https://wa.me/639382142520" target="_blank" rel="noopener noreferrer" class="w-full rounded-full border border-maroon/30 bg-paper px-6 py-3 text-center text-sm font-semibold text-maroon transition-colors hover:bg-cream sm:w-auto">Chat on WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="relative mx-auto mt-14 max-w-4xl overflow-hidden rounded-3xl shadow-[0_20px_50px_-20px_rgba(142,42,36,0.45)]">
+        <img src="images/serving-hero.jpg" alt="A guest being served a full plate at a Good Old Days buffet" class="aspect-[9/7] w-full object-cover" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust strip -->
+  <section class="border-y border-line bg-paper">
+    <div class="mx-auto grid max-w-6xl grid-cols-2 gap-8 px-5 py-10 sm:px-8 md:grid-cols-4">
+      <div class="text-center">
+        <div class="mx-auto flex h-11 w-11 items-center justify-center rounded-full bg-cream text-maroon">
+          <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="18" height="11" rx="1.5"/><path d="M3 12h18"/><path d="M8 4.5c0 1.5 1 2.5 4 2.5s4-1 4-2.5"/></svg>
+        </div>
+        <h3 class="mt-3 font-display text-sm font-semibold text-ink">Generous Servings</h3>
+        <p class="mt-1 text-xs leading-relaxed text-ink-soft">Full plates and full trays, every order.</p>
+      </div>
+      <div class="text-center">
+        <div class="mx-auto flex h-11 w-11 items-center justify-center rounded-full bg-cream text-maroon">
+          <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 21h10"/><path d="M8 21v-6"/><path d="M16 21v-6"/><path d="M6.5 15c-1.9 0-3.5-1.6-3.5-3.5S4.6 8 6.5 8c.3-2.3 2.3-4 4.6-4a4.9 4.9 0 0 1 1.9.4A4.5 4.5 0 0 1 17.5 8c1.9 0 3.5 1.6 3.5 3.5S19.4 15 17.5 15h-11Z"/></svg>
+        </div>
+        <h3 class="mt-3 font-display text-sm font-semibold text-ink">Home-Style Recipes</h3>
+        <p class="mt-1 text-xs leading-relaxed text-ink-soft">Kapampangan and Filipino classics, cooked the traditional way.</p>
+      </div>
+      <div class="text-center">
+        <div class="mx-auto flex h-11 w-11 items-center justify-center rounded-full bg-cream text-maroon">
+          <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 20 14.5 4.5 20 10 4 20Z"/><path d="M14 6.5 17.5 10"/><circle cx="7" cy="16" r="0.8" fill="currentColor" stroke="none"/><circle cx="10" cy="13" r="0.8" fill="currentColor" stroke="none"/></svg>
+        </div>
+        <h3 class="mt-3 font-display text-sm font-semibold text-ink">Any Occasion</h3>
+        <p class="mt-1 text-xs leading-relaxed text-ink-soft">From office lunches to family celebrations.</p>
+      </div>
+      <div class="text-center">
+        <div class="mx-auto flex h-11 w-11 items-center justify-center rounded-full bg-cream text-maroon">
+          <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="8" cy="8" r="2.5"/><circle cx="17" cy="9" r="2"/><path d="M3.5 19c0-2.8 2-4.5 4.5-4.5s4.5 1.7 4.5 4.5"/><path d="M13.5 19c0-2.2 1.5-3.5 3.5-3.5s3.5 1.3 3.5 3.5"/></svg>
+        </div>
+        <h3 class="mt-3 font-display text-sm font-semibold text-ink">Easy Booking</h3>
+        <p class="mt-1 text-xs leading-relaxed text-ink-soft">Message us on WhatsApp or Messenger to get a quote.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu -->
+  <section id="menu" class="mx-auto max-w-6xl scroll-mt-20 px-5 py-20 sm:px-8">
+    <div class="mx-auto max-w-2xl text-center">
+      <span class="text-xs font-semibold uppercase tracking-[0.16em] text-amber">Crowd Favorites</span>
+      <h2 class="mt-2 text-balance font-display text-3xl font-semibold text-maroon sm:text-4xl">A taste of the good old days</h2>
+      <p class="mt-3 text-ink-soft">A few of the dishes our guests keep coming back for.</p>
+    </div>
+
+    <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <!-- dish card template repeated -->
+      <article class="overflow-hidden rounded-2xl border border-line bg-paper">
+        <div class="relative h-36">
+          <img src="images/dish-sipo-egg.jpg" alt="Sipo Egg" class="h-full w-full object-cover" />
+          <span class="absolute left-3 top-3 rounded-full bg-paper/90 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wide text-maroon">Seafood &amp; Egg</span>
+        </div>
+        <div class="p-4">
+          <h3 class="font-display text-base font-semibold text-ink">Sipo Egg</h3>
+          <p class="mt-1 text-sm leading-relaxed text-ink-soft">Shrimp, ham, and quail eggs stir-fried with fresh vegetables.</p>
+          <div class="mt-3 flex items-center justify-between" data-inert>
+            <div class="flex items-center gap-1 rounded-full border border-line bg-cream/60 p-1">
+              <button type="button" disabled class="flex h-7 w-7 items-center justify-center rounded-full text-maroon opacity-30"><svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/></svg></button>
+              <span class="w-5 text-center text-sm font-semibold text-ink">0</span>
+              <button type="button" class="flex h-7 w-7 items-center justify-center rounded-full bg-maroon text-cream"><svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="overflow-hidden rounded-2xl border border-line bg-paper">
+        <div class="relative h-36">
+          <img src="images/dish-shanghai-rolls.jpg" alt="Golden Shanghai Rolls" class="h-full w-full object-cover" />
+          <span class="absolute left-3 top-3 rounded-full bg-paper/90 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wide text-maroon">Appetizer</span>
+        </div>
+        <div class="p-4">
+          <h3 class="font-display text-base font-semibold text-ink">Golden Shanghai Rolls</h3>
+          <p class="mt-1 text-sm leading-relaxed text-ink-soft">Crispy lumpia shanghai, fried golden and served hot.</p>
+          <div class="mt-3 flex items-center justify-between" data-inert>
+            <div class="flex items-center gap-1 rounded-full border border-line bg-cream/60 p-1">
+              <button type="button" disabled class="flex h-7 w-7 items-center justify-center rounded-full text-maroon opacity-30"><svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/></svg></button>
+              <span class="w-5 text-center text-sm font-semibold text-ink">0</span>
+              <button type="button" class="flex h-7 w-7 items-center justify-center rounded-full bg-maroon text-cream"><svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="overflow-hidden rounded-2xl border border-line bg-paper">
+        <div class="relative h-36">
+          <img src="images/dish-beef-lengua.jpg" alt="Beef Lengua" class="h-full w-full object-cover" />
+          <span class="absolute left-3 top-3 rounded-full bg-paper/90 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wide text-maroon">Beef</span>
+        </div>
+        <div class="p-4">
+          <h3 class="font-display text-base font-semibold text-ink">Beef Lengua</h3>
+          <p class="mt-1 text-sm leading-relaxed text-ink-soft">Tender ox tongue simmered in a rich, savory sauce.</p>
+          <div class="mt-3 flex items-center justify-between" data-inert>
+            <div class="flex items-center gap-1 rounded-full border border-line bg-cream/60 p-1">
+              <button type="button" disabled class="flex h-7 w-7 items-center justify-center rounded-full text-maroon opacity-30"><svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/></svg></button>
+              <span class="w-5 text-center text-sm font-semibold text-ink">0</span>
+              <button type="button" class="flex h-7 w-7 items-center justify-center rounded-full bg-maroon text-cream"><svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="overflow-hidden rounded-2xl border border-line bg-paper">
+        <div class="relative h-36">
+          <img src="images/dish-fried-chicken.jpg" alt="Signature Fried Chicken" class="h-full w-full object-cover" />
+          <span class="absolute left-3 top-3 rounded-full bg-paper/90 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wide text-maroon">Chicken</span>
+        </div>
+        <div class="p-4">
+          <h3 class="font-display text-base font-semibold text-ink">Signature Fried Chicken</h3>
+          <p class="mt-1 text-sm leading-relaxed text-ink-soft">Crispy-skinned fried chicken with a squeeze of calamansi.</p>
+          <div class="mt-3 flex items-center justify-between" data-inert>
+            <div class="flex items-center gap-1 rounded-full border border-line bg-cream/60 p-1">
+              <button type="button" disabled class="flex h-7 w-7 items-center justify-center rounded-full text-maroon opacity-30"><svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/></svg></button>
+              <span class="w-5 text-center text-sm font-semibold text-ink">0</span>
+              <button type="button" class="flex h-7 w-7 items-center justify-center rounded-full bg-maroon text-cream"><svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="overflow-hidden rounded-2xl border border-line bg-paper">
+        <div class="relative h-36">
+          <img src="images/dish-baked-bangus.jpg" alt="Baked Bangus with Salted Egg" class="h-full w-full object-cover" />
+          <span class="absolute left-3 top-3 rounded-full bg-paper/90 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wide text-maroon">Seafood</span>
+        </div>
+        <div class="p-4">
+          <h3 class="font-display text-base font-semibold text-ink">Baked Bangus with Salted Egg</h3>
+          <p class="mt-1 text-sm leading-relaxed text-ink-soft">Milkfish baked and topped with salted egg and vegetables.</p>
+          <div class="mt-3 flex items-center justify-between" data-inert>
+            <div class="flex items-center gap-1 rounded-full border border-line bg-cream/60 p-1">
+              <button type="button" disabled class="flex h-7 w-7 items-center justify-center rounded-full text-maroon opacity-30"><svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/></svg></button>
+              <span class="w-5 text-center text-sm font-semibold text-ink">0</span>
+              <button type="button" class="flex h-7 w-7 items-center justify-center rounded-full bg-maroon text-cream"><svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="overflow-hidden rounded-2xl border border-line bg-paper">
+        <div class="relative h-36">
+          <img src="images/dish-pancit.jpg" alt="Good Old Days' Pancit" class="h-full w-full object-cover" />
+          <span class="absolute left-3 top-3 rounded-full bg-paper/90 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wide text-maroon">Noodles</span>
+        </div>
+        <div class="p-4">
+          <h3 class="font-display text-base font-semibold text-ink">Good Old Days' Pancit</h3>
+          <p class="mt-1 text-sm leading-relaxed text-ink-soft">Our go-to pancit recipe, loaded with shrimp and fresh veggies.</p>
+          <div class="mt-3 flex items-center justify-between" data-inert>
+            <div class="flex items-center gap-1 rounded-full border border-line bg-cream/60 p-1">
+              <button type="button" disabled class="flex h-7 w-7 items-center justify-center rounded-full text-maroon opacity-30"><svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/></svg></button>
+              <span class="w-5 text-center text-sm font-semibold text-ink">0</span>
+              <button type="button" class="flex h-7 w-7 items-center justify-center rounded-full bg-maroon text-cream"><svg viewBox="0 0 24 24" class="h-3.5 w-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="mt-6 text-center text-sm text-ink-soft">This is only a sample of our menu - message us for the full list and pricing per tray.</p>
+  </section>
+
+  <!-- Services -->
+  <section class="bg-paper">
+    <div class="mx-auto max-w-6xl px-5 py-20 sm:px-8">
+      <div class="mx-auto max-w-2xl text-center">
+        <span class="text-xs font-semibold uppercase tracking-[0.16em] text-amber">What We Offer</span>
+        <h2 class="mt-2 text-balance font-display text-3xl font-semibold text-maroon sm:text-4xl">Catering for every occasion</h2>
+        <p class="mt-3 text-ink-soft">Tell us the headcount and the occasion - we'll take care of the rest.</p>
+      </div>
+      <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="group rounded-2xl border border-line p-5">
+          <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-cream text-maroon"><svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="18" height="11" rx="1.5"/><path d="M3 12h18"/><path d="M8 4.5c0 1.5 1 2.5 4 2.5s4-1 4-2.5"/></svg></div>
+          <h3 class="mt-4 font-display text-lg font-semibold text-ink">Food Trays</h3>
+          <p class="mt-1.5 text-sm leading-relaxed text-ink-soft">Family-size trays of your favorite dishes, ready to serve.</p>
+        </div>
+        <div class="group rounded-2xl border border-line p-5">
+          <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-cream text-maroon"><svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 21h10"/><path d="M8 21v-6"/><path d="M16 21v-6"/><path d="M6.5 15c-1.9 0-3.5-1.6-3.5-3.5S4.6 8 6.5 8c.3-2.3 2.3-4 4.6-4a4.9 4.9 0 0 1 1.9.4A4.5 4.5 0 0 1 17.5 8c1.9 0 3.5 1.6 3.5 3.5S19.4 15 17.5 15h-11Z"/></svg></div>
+          <h3 class="mt-4 font-display text-lg font-semibold text-ink">Catering Services</h3>
+          <p class="mt-1.5 text-sm leading-relaxed text-ink-soft">Full-service catering with setup, buffet lines, and serving staff.</p>
+        </div>
+        <div class="group rounded-2xl border border-line p-5">
+          <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-cream text-maroon"><svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 8.5 12 4l9 4.5-9 4.5-9-4.5Z"/><path d="M3 8.5V16l9 4.5 9-4.5V8.5"/><path d="M12 13v7.5"/></svg></div>
+          <h3 class="mt-4 font-display text-lg font-semibold text-ink">Bento Meals &amp; Packed Meals</h3>
+          <p class="mt-1.5 text-sm leading-relaxed text-ink-soft">Individually packed meals for meetings, seminars, or giveaways.</p>
+        </div>
+        <div class="group rounded-2xl border border-line p-5">
+          <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-cream text-maroon"><svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7.5" width="18" height="12" rx="1.5"/><path d="M8 7.5V6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v1.5"/><path d="M3 12.5h18"/></svg></div>
+          <h3 class="mt-4 font-display text-lg font-semibold text-ink">Corporate Lunch</h3>
+          <p class="mt-1.5 text-sm leading-relaxed text-ink-soft">Reliable, on-time meals for the office.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="mx-auto max-w-3xl scroll-mt-20 px-5 py-20 sm:px-8">
+    <div class="text-center">
+      <span class="text-xs font-semibold uppercase tracking-[0.16em] text-amber">Our Story</span>
+      <h2 class="mt-2 text-balance font-display text-3xl font-semibold text-maroon sm:text-4xl">About Good Old Days by Jason's Kitchen</h2>
+    </div>
+    <div class="mx-auto mt-8 flex max-w-2xl flex-col gap-5">
+      <p class="text-balance text-center leading-relaxed text-ink-soft">Good Old Days by Jason's Kitchen started with a simple idea: food should be shared generously, the way it always has been in Kapampangan homes.</p>
+      <p class="text-balance text-center leading-relaxed text-ink-soft">We cook the dishes we grew up with - the ones that show up at reunions, fiestas, and Sunday lunches - and bring them to your event, your office, or your family table.</p>
+      <p class="text-balance text-center leading-relaxed text-ink-soft">Whether it's a tray of pancit for a small gathering or full catering for a hundred guests, we cook every order like it's for our own family.</p>
+    </div>
+    <div class="mx-auto mt-10 grid max-w-3xl grid-cols-2 gap-4">
+      <div class="overflow-hidden rounded-2xl shadow-sm">
+        <img src="images/buffet-serving-left.jpg" alt="Servers plating trays of food at a Good Old Days event" class="aspect-[4/5] w-full object-cover" />
+      </div>
+      <div class="overflow-hidden rounded-2xl shadow-sm">
+        <img src="images/buffet-serving-right.jpg" alt="Staff serving buffet trays at a Good Old Days catering event" class="aspect-[4/5] w-full object-cover" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="scroll-mt-20 bg-paper">
+    <div class="mx-auto max-w-4xl px-5 py-20 sm:px-8">
+      <div class="mx-auto max-w-3xl text-center">
+        <span class="text-xs font-semibold uppercase tracking-[0.16em] text-amber">Get in Touch</span>
+        <h2 class="mt-2 text-balance font-display text-3xl font-semibold text-maroon sm:text-4xl">Let's plan your next event</h2>
+        <p class="mt-3 text-ink-soft">Reach out for a quote - we're happy to help you plan the menu.</p>
+      </div>
+
+      <div class="mt-10 grid gap-5 sm:grid-cols-3">
+        <a href="https://wa.me/639382142520" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center rounded-2xl border border-line bg-cream p-6 text-center transition-shadow hover:shadow-[0_8px_24px_-12px_rgba(142,42,36,0.35)]">
+          <span class="flex h-11 w-11 items-center justify-center rounded-full bg-paper text-maroon"><svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4.5h16v11H8.5L4 19.5v-4H4Z"/></svg></span>
+          <span class="mt-3 text-xs font-semibold uppercase tracking-[0.14em] text-amber">WhatsApp</span>
+          <span class="mt-1 text-sm font-medium text-ink">+63 938 214 2520</span>
+        </a>
+        <a href="tel:+639382142520" class="flex flex-col items-center rounded-2xl border border-line bg-cream p-6 text-center transition-shadow hover:shadow-[0_8px_24px_-12px_rgba(142,42,36,0.35)]">
+          <span class="flex h-11 w-11 items-center justify-center rounded-full bg-paper text-maroon"><svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6.5 3h3l1.5 4-2 1.5a12 12 0 0 0 6.5 6.5l1.5-2 4 1.5v3a2 2 0 0 1-2 2C10.5 19 5 13.5 4.5 5a2 2 0 0 1 2-2Z"/></svg></span>
+          <span class="mt-3 text-xs font-semibold uppercase tracking-[0.14em] text-amber">Call or Text</span>
+          <span class="mt-1 text-sm font-medium text-ink">+63 938 214 2520</span>
+        </a>
+        <a href="mailto:goodolddays.fcs@gmail.com" class="flex flex-col items-center rounded-2xl border border-line bg-cream p-6 text-center transition-shadow hover:shadow-[0_8px_24px_-12px_rgba(142,42,36,0.35)]">
+          <span class="flex h-11 w-11 items-center justify-center rounded-full bg-paper text-maroon"><svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span>
+          <span class="mt-3 text-xs font-semibold uppercase tracking-[0.14em] text-amber">Email</span>
+          <span class="mt-1 text-sm font-medium text-ink">goodolddays.fcs@gmail.com</span>
+        </a>
+      </div>
+
+      <div class="mt-6 flex items-center justify-center gap-2 text-sm text-ink-soft">
+        <svg viewBox="0 0 24 24" class="h-4 w-4 text-maroon" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s7-6.3 7-11.5A7 7 0 0 0 5 9.5C5 14.7 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.3"/></svg>
+        <span>Serving: Pampanga and nearby areas</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="mx-auto max-w-6xl px-5 pb-20 sm:px-8">
+    <div class="relative overflow-hidden rounded-3xl bg-maroon px-8 py-14 text-center sm:px-16">
+      <div class="pointer-events-none absolute inset-0 bg-arch-pattern opacity-10"></div>
+      <h2 class="relative font-display text-3xl font-semibold text-cream sm:text-4xl">Planning an event?</h2>
+      <p class="relative mx-auto mt-3 max-w-md text-cream/80">Let's talk about your menu - big or small, we'd love to cook for you.</p>
+      <a href="https://wa.me/639382142520" target="_blank" rel="noopener noreferrer" class="relative mt-7 inline-flex items-center justify-center rounded-full bg-cream px-6 py-3 text-sm font-semibold text-maroon shadow-sm transition-colors hover:bg-amber-light">Message Us on WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-line bg-paper">
+    <div class="mx-auto max-w-6xl px-5 py-12 sm:px-8">
+      <div class="flex flex-col gap-10 sm:flex-row sm:justify-between">
+        <div class="max-w-sm">
+          <div class="flex items-center gap-2.5">
+            <span class="relative h-10 w-10 shrink-0 overflow-hidden rounded-full shadow-sm"><img src="images/logo.png" alt="" class="h-full w-full object-cover" /></span>
+            <span class="leading-tight">
+              <span class="block font-display text-lg font-semibold tracking-tight text-maroon">Good Old Days</span>
+              <span class="block text-[11px] font-medium uppercase tracking-[0.18em] text-amber">by Jason's Kitchen</span>
+            </span>
+          </div>
+          <p class="mt-4 font-display text-lg italic text-ink-soft">&ldquo;Because we believe in serving generously&rdquo;</p>
+        </div>
+
+        <div class="grid grid-cols-2 gap-10 sm:gap-16">
+          <div>
+            <h3 class="text-xs font-semibold uppercase tracking-[0.16em] text-amber">Menu</h3>
+            <ul class="mt-3 flex flex-col gap-2 text-sm text-ink-soft">
+              <li><a href="#top" class="hover:text-maroon">Home</a></li>
+              <li><a href="#menu" class="hover:text-maroon">Menu</a></li>
+              <li><a href="#about" class="hover:text-maroon">About</a></li>
+              <li><a href="#contact" class="hover:text-maroon">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-xs font-semibold uppercase tracking-[0.16em] text-amber">Get in Touch</h3>
+            <ul class="mt-3 flex flex-col gap-2 text-sm text-ink-soft">
+              <li><a href="tel:+639382142520" class="flex items-center gap-2 hover:text-maroon">+63 938 214 2520</a></li>
+              <li><a href="mailto:goodolddays.fcs@gmail.com" class="flex items-center gap-2 hover:text-maroon">goodolddays.fcs@gmail.com</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-10 flex flex-col gap-2 border-t border-line pt-6 text-xs text-ink-soft sm:flex-row sm:items-center sm:justify-between">
+        <p>&copy; 2026 Good Old Days by Jason's Kitchen. All rights reserved.</p>
+        <p>Because we believe in serving generously.</p>
+      </div>
+      <p class="mt-4 text-center text-[11px] text-ink-soft/70 sm:text-left">This page is a static, non-functional preview for demo purposes and is not the live ordering site.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

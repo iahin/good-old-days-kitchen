@@ -64,6 +64,14 @@ export interface Dictionary {
   };
   cta: { title: string; subtitle: string; button: string };
   footer: { tagline: string; rights: string };
+  cart: {
+    title: string;
+    empty: string;
+    orderButton: string;
+    clearButton: string;
+    messageGreeting: string;
+    messageClosing: string;
+  };
 }
 
 const en: Dictionary = {
@@ -73,7 +81,7 @@ const en: Dictionary = {
     eyebrow: "Pampanga-Based Catering",
     title: "Filipino comfort food, served the generous way",
     quote: "Because we believe in serving generously",
-    body: "From family reunions to corporate lunches, Good Old Days by Jason's Kitchen brings home-style Kapampangan and Filipino dishes to your table — full trays, full plates, full hearts.",
+    body: "From family reunions to corporate lunches, Good Old Days by Jason's Kitchen brings home-style Kapampangan and Filipino dishes to your table - full trays, full plates, full hearts.",
     ctaMenu: "See Our Dishes",
     ctaWhatsapp: "Chat on WhatsApp",
   },
@@ -88,7 +96,7 @@ const en: Dictionary = {
   services: {
     eyebrow: "What We Offer",
     title: "Catering for every occasion",
-    subtitle: "Tell us the headcount and the occasion — we'll take care of the rest.",
+    subtitle: "Tell us the headcount and the occasion - we'll take care of the rest.",
     items: [
       { title: "Food Trays", desc: "Family-size trays of your favorite dishes, ready to serve." },
       { title: "Catering Services", desc: "Full-service catering with setup, buffet lines, and serving staff." },
@@ -112,14 +120,14 @@ const en: Dictionary = {
       { name: "Baked Bangus with Salted Egg", desc: "Milkfish baked and topped with salted egg and vegetables.", tag: "Seafood" },
       { name: "Good Old Days' Pancit", desc: "Our go-to pancit recipe, loaded with shrimp and fresh veggies.", tag: "Noodles" },
     ],
-    note: "This is only a sample of our menu — message us for the full list and pricing per tray.",
+    note: "This is only a sample of our menu - message us for the full list and pricing per tray.",
   },
   about: {
     eyebrow: "Our Story",
     title: "About Good Old Days by Jason's Kitchen",
     paragraphs: [
       "Good Old Days by Jason's Kitchen started with a simple idea: food should be shared generously, the way it always has been in Kapampangan homes.",
-      "We cook the dishes we grew up with — the ones that show up at reunions, fiestas, and Sunday lunches — and bring them to your event, your office, or your family table.",
+      "We cook the dishes we grew up with - the ones that show up at reunions, fiestas, and Sunday lunches - and bring them to your event, your office, or your family table.",
       "Whether it's a tray of pancit for a small gathering or full catering for a hundred guests, we cook every order like it's for our own family.",
     ],
     valuesTitle: "What we stand for",
@@ -132,7 +140,7 @@ const en: Dictionary = {
   contact: {
     eyebrow: "Get in Touch",
     title: "Let's plan your next event",
-    subtitle: "Reach out for a quote — we're happy to help you plan the menu.",
+    subtitle: "Reach out for a quote - we're happy to help you plan the menu.",
     phoneLabel: "Call or Text",
     emailLabel: "Email",
     messengerLabel: "Messenger",
@@ -149,12 +157,20 @@ const en: Dictionary = {
   },
   cta: {
     title: "Planning an event?",
-    subtitle: "Let's talk about your menu — big or small, we'd love to cook for you.",
+    subtitle: "Let's talk about your menu - big or small, we'd love to cook for you.",
     button: "Message Us on WhatsApp",
   },
   footer: {
     tagline: "Because we believe in serving generously.",
     rights: "All rights reserved.",
+  },
+  cart: {
+    title: "Your Order",
+    empty: "Your order is empty. Tap + on any dish to add it.",
+    orderButton: "Order via WhatsApp",
+    clearButton: "Clear",
+    messageGreeting: "Hi Good Old Days! I'd like to order:",
+    messageClosing: "Please send me pricing and availability. Thank you!",
   },
 };
 
@@ -165,7 +181,7 @@ const tl: Dictionary = {
     eyebrow: "Catering mula Pampanga",
     title: "Lutong-bahay na Filipino, sagana sa serving",
     quote: "Because we believe in serving generously",
-    body: "Mula sa reunions hanggang sa corporate lunch, dinadala ng Good Old Days by Jason's Kitchen ang tunay na lasa ng Kapampangan at Filipino na pagkain sa inyong mesa — puno ang trays, puno ang plato, puno ang puso.",
+    body: "Mula sa reunions hanggang sa corporate lunch, dinadala ng Good Old Days by Jason's Kitchen ang tunay na lasa ng Kapampangan at Filipino na pagkain sa inyong mesa - puno ang trays, puno ang plato, puno ang puso.",
     ctaMenu: "Tingnan ang Menu",
     ctaWhatsapp: "Mag-chat sa WhatsApp",
   },
@@ -180,7 +196,7 @@ const tl: Dictionary = {
   services: {
     eyebrow: "Mga Serbisyo",
     title: "Catering para sa bawat okasyon",
-    subtitle: "Sabihin lang ang bilang ng bisita at okasyon — kami na ang bahala.",
+    subtitle: "Sabihin lang ang bilang ng bisita at okasyon - kami na ang bahala.",
     items: [
       { title: "Food Trays", desc: "Family-size na trays ng paborito ninyong ulam, handa nang ihain." },
       { title: "Catering Services", desc: "Full-service catering na may setup, buffet line, at serving staff." },
@@ -204,14 +220,14 @@ const tl: Dictionary = {
       { name: "Baked Bangus with Salted Egg", desc: "Inihaw na bangus na tinopping ng salted egg at gulay.", tag: "Seafood" },
       { name: "Pancit ng Good Old Days", desc: "Ang paborito naming pancit recipe, puno ng hipon at sariwang gulay.", tag: "Pansit" },
     ],
-    note: "Sample lamang ito ng aming menu — mag-message para sa buong listahan at presyo per tray.",
+    note: "Sample lamang ito ng aming menu - mag-message para sa buong listahan at presyo per tray.",
   },
   about: {
     eyebrow: "Ang Aming Kwento",
     title: "Tungkol sa Good Old Days by Jason's Kitchen",
     paragraphs: [
       "Nagsimula ang Good Old Days by Jason's Kitchen sa simpleng paniniwala: dapat saganang ibahagi ang pagkain, tulad ng nakasanayan sa tahanang Kapampangan.",
-      "Niluluto namin ang mga ulam na kinalakihan namin — yung lumalabas sa reunion, fiesta, at Linggong tanghalian — at dinadala ito sa inyong event, opisina, o mesa ng pamilya.",
+      "Niluluto namin ang mga ulam na kinalakihan namin - yung lumalabas sa reunion, fiesta, at Linggong tanghalian - at dinadala ito sa inyong event, opisina, o mesa ng pamilya.",
       "Isang tray man ng pancit para sa maliit na gathering o full catering para sa isandaang bisita, niluluto namin ang bawat order na parang para sa sarili naming pamilya.",
     ],
     valuesTitle: "Ang aming pinaninindigan",
@@ -224,7 +240,7 @@ const tl: Dictionary = {
   contact: {
     eyebrow: "Makipag-ugnayan",
     title: "Balak natin ang susunod ninyong event",
-    subtitle: "Mag-message para sa quote — masaya kaming tumulong sa pagplano ng menu.",
+    subtitle: "Mag-message para sa quote - masaya kaming tumulong sa pagplano ng menu.",
     phoneLabel: "Tumawag o Mag-text",
     emailLabel: "Email",
     messengerLabel: "Messenger",
@@ -241,12 +257,20 @@ const tl: Dictionary = {
   },
   cta: {
     title: "May balak na event?",
-    subtitle: "Usapan natin ang menu ninyo — malaki man o maliit, gusto namin kayong lutuan.",
+    subtitle: "Usapan natin ang menu ninyo - malaki man o maliit, gusto namin kayong lutuan.",
     button: "Mag-mensahe sa WhatsApp",
   },
   footer: {
     tagline: "Because we believe in serving generously.",
     rights: "Nakalaan ang lahat ng karapatan.",
+  },
+  cart: {
+    title: "Iyong Order",
+    empty: "Wala pang laman ang order mo. Pindutin ang + sa gustong ulam.",
+    orderButton: "I-order sa WhatsApp",
+    clearButton: "I-clear",
+    messageGreeting: "Hi Good Old Days! Gusto ko pong mag-order ng:",
+    messageClosing: "Paki-send po ng presyo at availability. Salamat!",
   },
 };
 
@@ -257,7 +281,7 @@ const pam: Dictionary = {
     eyebrow: "Catering a Manibat Pampanga",
     title: "Kapampangan a pamangan, mayumu at masagana",
     quote: "Because we believe in serving generously",
-    body: "Manibat king reunion anggang king corporate lunch, ing Good Old Days by Jason's Kitchen mangdara king tune a lasa ning Kapampangan at Filipino a pamangan king kekayung lamesa — pepnu deng trays, pepnu deng pinggan, pepnu ing kekang pusu.",
+    body: "Manibat king reunion anggang king corporate lunch, ing Good Old Days by Jason's Kitchen mangdara king tune a lasa ning Kapampangan at Filipino a pamangan king kekayung lamesa - pepnu deng trays, pepnu deng pinggan, pepnu ing kekang pusu.",
     ctaMenu: "Lawan Deng Ulam",
     ctaWhatsapp: "Sulat Kekami king WhatsApp",
   },
@@ -272,7 +296,7 @@ const pam: Dictionary = {
   services: {
     eyebrow: "Deng Sinupan Mi",
     title: "Catering para king balang okasyon",
-    subtitle: "Sabian mu la ing bilang da reng makibung at ing okasyon — kami ne ing bahala.",
+    subtitle: "Sabian mu la ing bilang da reng makibung at ing okasyon - kami ne ing bahala.",
     items: [
       { title: "Food Trays", desc: "Family-size a trays da reng paborito yung ulam, akakas ne ing pamialan." },
       { title: "Catering Services", desc: "Full-service catering a atin setup, buffet line, at serving staff." },
@@ -296,14 +320,14 @@ const pam: Dictionary = {
       { name: "Baked Bangus with Salted Egg", desc: "Bangus a inaba at atlungan salted egg at gulayan.", tag: "Seafood" },
       { name: "Pancit ning Good Old Days", desc: "Ing paborito ming recipe ning pancit, pepnu hipon at bayung gulayan.", tag: "Pansit" },
     ],
-    note: "Sample yamu iti ning kekaming menu — sulat kekami para king mikakumpletung listahan at pisu king balang tray.",
+    note: "Sample yamu iti ning kekaming menu - sulat kekami para king mikakumpletung listahan at pisu king balang tray.",
   },
   about: {
     eyebrow: "Ing Kekaming Kasalesayan",
     title: "Tungkul king Good Old Days by Jason's Kitchen",
     paragraphs: [
       "Ing Good Old Days by Jason's Kitchen migumpisa king metung a simpling paniwala: dapat masaganang mibiye ing pamangan, anti karing bale Kapampangan.",
-      "Lutu mi deng ulam a kayanakan mi — deng milalako king reunion, fiesta, at Lingu a tangdi — at dara mi ini king kekayung event, opisina, o lamesa da reng pamilya.",
+      "Lutu mi deng ulam a kayanakan mi - deng milalako king reunion, fiesta, at Lingu a tangdi - at dara mi ini king kekayung event, opisina, o lamesa da reng pamilya.",
       "Metung man a tray ning pancit para king mababa a pamibung o full catering para king dinalan a makibung, lutu mi ing balang order a antimo para king sarili ming pamilya.",
     ],
     valuesTitle: "Ing kekaming panindigan",
@@ -316,7 +340,7 @@ const pam: Dictionary = {
   contact: {
     eyebrow: "Sulat Kekami",
     title: "Planuan tamu ing anak yung event",
-    subtitle: "Sulat kekami para king quote — masaya kami tumulung king pamialan ning menu.",
+    subtitle: "Sulat kekami para king quote - masaya kami tumulung king pamialan ning menu.",
     phoneLabel: "Tawagan o i-text",
     emailLabel: "Email",
     messengerLabel: "Messenger",
@@ -333,12 +357,20 @@ const pam: Dictionary = {
   },
   cta: {
     title: "Atin kang plano bang event?",
-    subtitle: "Pag-usapan ta ing menu mu — dakal man o mababa, buri mi kang lutuan.",
+    subtitle: "Pag-usapan ta ing menu mu - dakal man o mababa, buri mi kang lutuan.",
     button: "Sulat Kekami king WhatsApp",
   },
   footer: {
     tagline: "Because we believe in serving generously.",
     rights: "Reserbadu deng lahat a karapatan.",
+  },
+  cart: {
+    title: "Ing Kekang Order",
+    empty: "Alang laman ing order mu. I-pindut ing + king buri mung ulam.",
+    orderButton: "I-order king WhatsApp",
+    clearButton: "I-clear",
+    messageGreeting: "Hi Good Old Days! Buri ke pin mag-order:",
+    messageClosing: "Pakisabi po ing presyo at availability. Malaus a salamat!",
   },
 };
 

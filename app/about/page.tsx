@@ -1,8 +1,11 @@
 "use client";
 
+import Image from "next/image";
 import { useLanguage } from "@/lib/i18n";
 import { SectionHeading } from "@/components/SectionHeading";
 import { CtaBanner } from "@/components/CtaBanner";
+import servingLeft from "@/public/images/buffet-serving-left.jpg";
+import servingRight from "@/public/images/buffet-serving-right.jpg";
 
 export default function AboutPage() {
   const { t } = useLanguage();
@@ -17,6 +20,27 @@ export default function AboutPage() {
               {p}
             </p>
           ))}
+        </div>
+
+        <div className="mx-auto mt-10 grid max-w-3xl grid-cols-2 gap-4">
+          <div className="relative aspect-[4/5] overflow-hidden rounded-2xl shadow-sm">
+            <Image
+              src={servingLeft}
+              alt="Servers plating trays of food at a Good Old Days event"
+              fill
+              sizes="(min-width: 640px) 24rem, 50vw"
+              className="object-cover"
+            />
+          </div>
+          <div className="relative aspect-[4/5] overflow-hidden rounded-2xl shadow-sm">
+            <Image
+              src={servingRight}
+              alt="Staff serving buffet trays at a Good Old Days catering event"
+              fill
+              sizes="(min-width: 640px) 24rem, 50vw"
+              className="object-cover"
+            />
+          </div>
         </div>
       </section>
 

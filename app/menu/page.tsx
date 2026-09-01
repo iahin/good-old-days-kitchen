@@ -5,6 +5,7 @@ import { SectionHeading } from "@/components/SectionHeading";
 import { ServiceCard } from "@/components/ServiceCard";
 import { DishCard } from "@/components/DishCard";
 import { CtaBanner } from "@/components/CtaBanner";
+import { DISH_IMAGES } from "@/lib/dish-images";
 import {
   TrayIcon,
   ChefHatIcon,
@@ -40,7 +41,7 @@ export default function MenuPage() {
         />
         <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {t.dishes.items.map((dish, i) => (
-            <DishCard key={dish.name} {...dish} index={i} />
+            <DishCard key={dish.name} {...dish} image={DISH_IMAGES[i]} index={i} />
           ))}
         </div>
         <p className="mt-6 text-center text-sm text-ink-soft">{t.dishes.note}</p>

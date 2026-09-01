@@ -134,3 +134,29 @@ export function XIcon({ className = base }: IconProps) {
     </svg>
   );
 }
+
+export function PlusIcon({ className = base }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" className={className} strokeWidth={2} stroke="currentColor" strokeLinecap="round">
+      <path d="M12 5v14M5 12h14" />
+    </svg>
+  );
+}
+
+export function MinusIcon({ className = base }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" className={className} strokeWidth={2} stroke="currentColor" strokeLinecap="round">
+      <path d="M5 12h14" />
+    </svg>
+  );
+}
+
+export function CartIcon({ className = base }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" className={className} strokeWidth={1.6} stroke="currentColor">
+      <circle cx="9" cy="20" r="1.3" fill="currentColor" stroke="none" />
+      <circle cx="18" cy="20" r="1.3" fill="currentColor" stroke="none" />
+      <path d="M3 4h2l2.3 11.4a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 2-1.6L21 8H6.2" />
+    </svg>
+  );
+}
