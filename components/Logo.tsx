@@ -9,12 +9,12 @@ export function Logo({ compact = false }: { compact?: boolean }) {
   const { t } = useLanguage();
 
   return (
-    <Link href="/" className="group flex items-center gap-2.5">
+    <Link href="/" aria-label={t.brand.name} className="group flex items-center gap-2.5">
       <span className="relative h-10 w-10 shrink-0 overflow-hidden rounded-full shadow-sm">
         <Image src={logo} alt="" className="object-cover" fill sizes="40px" />
       </span>
       {!compact && (
-        <span className="leading-tight">
+        <span className="brand-wordmark leading-tight">
           <span className="block font-display text-lg font-semibold tracking-tight text-maroon">
             {t.brand.name}
           </span>

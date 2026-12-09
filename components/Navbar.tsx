@@ -1,15 +1,17 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { usePathname } from "next/navigation";
+import { useRef, useState } from "react";
 import { useLanguage } from "@/lib/i18n";
-import { SITE } from "@/lib/site-data";
 import { Logo } from "@/components/Logo";
+import { CartWidget } from "@/components/CartWidget";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
-import { MenuBarsIcon, XIcon } from "@/components/Icons";
 
 export function Navbar() {
   const { t } = useLanguage();
+  const pathname = usePathname();
+  const toggle = useRef<HTMLButtonElement>(null);
   const [open, setOpen] = useState(false);
 
   const links = [
@@ -20,71 +22,88 @@ export function Navbar() {
   ];
 
   return (
-    <header className="sticky top-0 z-40 border-b border-line bg-cream/90 backdrop-blur">
+    <header
+      className="site-header sticky top-0 z-40 border-b border-line bg-cream/95 backdrop-blur"
+      onKeyDown={(event) => {
+        if (
+          event.key === "Escape" &&
+          open &&
+          !(event.target instanceof Element && event.target.closest("dialog"))
+        ) {
+          setOpen(false);
+          toggle.current?.focus();
+        }
+      }}
+    >
       <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-3 sm:px-8">
         <Logo />
 
-        <nav className="hidden items-center gap-7 md:flex">
-          {links.map((link) => (
-            <Link
-              key={link.href}
-              href={link.href}
-              className="text-sm font-medium text-ink-soft transition-colors hover:text-maroon"
-            >
-              {link.label}
-            </Link>
-          ))}
-        </nav>
-
-        <div className="hidden items-center gap-3 md:flex">
+        <div className="hidden items-center gap-6 lg:flex">
           <LanguageSwitcher />
-          <a
-            href={SITE.whatsappLink}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="rounded-full bg-maroon px-4 py-2 text-sm font-semibold text-cream shadow-sm transition-colors hover:bg-maroon-dark"
+          <nav
+            data-language-content
+            className="flex items-center gap-5 border-l border-line pl-6"
           >
-            {t.nav.cta}
-          </a>
-        </div>
-
-        <button
-          type="button"
-          className="flex h-9 w-9 items-center justify-center rounded-full border border-line text-ink md:hidden"
-          onClick={() => setOpen((v) => !v)}
-          aria-label="Toggle menu"
-        >
-          {open ? <XIcon className="h-5 w-5" /> : <MenuBarsIcon className="h-5 w-5" />}
-        </button>
-      </div>
-
-      {open && (
-        <div className="border-t border-line bg-cream px-5 pb-5 pt-2 md:hidden">
-          <nav className="flex flex-col gap-1">
             {links.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
-                onClick={() => setOpen(false)}
-                className="rounded-lg px-2 py-2.5 text-sm font-medium text-ink-soft hover:bg-paper hover:text-maroon"
+                aria-current={pathname === link.href ? "page" : undefined}
+                className="nav-link inline-flex min-h-11 items-center text-sm font-medium text-ink-soft hover:text-maroon"
               >
                 {link.label}
               </Link>
             ))}
           </nav>
-          <div className="mt-3 flex items-center justify-between gap-3">
-            <LanguageSwitcher />
-            <a
-              href={SITE.whatsappLink}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="rounded-full bg-maroon px-4 py-2 text-sm font-semibold text-cream"
-            >
-              {t.nav.cta}
-            </a>
+        </div>
+
+        <div className="flex shrink-0 items-center gap-2 sm:gap-3">
+          <button
+            type="button"
+            ref={toggle}
+            className="flex size-11 items-center justify-center rounded-full border border-line text-ink lg:hidden"
+            onClick={() => setOpen((v) => !v)}
+            aria-label={t.nav.menu}
+            aria-expanded={open}
+            aria-controls="mobile-navigation"
+          >
+            <span className="menu-glyph" aria-hidden="true">
+              <span />
+              <span />
+              <span />
+            </span>
+          </button>
+          <CartWidget />
+        </div>
+      </div>
+
+      <div
+        id="mobile-navigation"
+        className="mobile-navigation grid lg:hidden"
+        data-open={open}
+        inert={!open}
+      >
+        <div className="overflow-hidden">
+          <div className="border-t border-line bg-cream px-5 pb-5 pt-2">
+            <nav data-language-content className="flex flex-col gap-1">
+              {links.map((link) => (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  aria-current={pathname === link.href ? "page" : undefined}
+                  onClick={() => setOpen(false)}
+                  className="rounded-lg px-3 py-3 text-sm font-medium text-ink-soft hover:bg-paper hover:text-maroon aria-[current=page]:bg-paper aria-[current=page]:text-maroon"
+                >
+                  {link.label}
+                </Link>
+              ))}
+            </nav>
+            <div className="mt-3 flex">
+              <LanguageSwitcher />
+            </div>
           </div>
         </div>
-      )}
+      </div>
     </header>
   );
 }

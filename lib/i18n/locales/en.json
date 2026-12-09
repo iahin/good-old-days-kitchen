@@ -1,0 +1,260 @@
+{
+  "nav": {
+    "home": "Home",
+    "menu": "Menu",
+    "about": "About",
+    "contact": "Contact",
+    "cta": "Message Us",
+    "language": "Language"
+  },
+  "brand": {
+    "name": "Good Old Days",
+    "subtitle": "by Jason's Kitchen"
+  },
+  "hero": {
+    "eyebrow": "Pampanga-Based Catering",
+    "title": "Filipino comfort food, served the generous way",
+    "quote": "Because we believe in serving generously",
+    "body": "From family reunions to corporate lunches, Good Old Days by Jason's Kitchen brings home-style Kapampangan and Filipino dishes to your table - full trays, full plates, full hearts.",
+    "ctaMenu": "See Our Dishes",
+    "ctaWhatsapp": "Chat on WhatsApp"
+  },
+  "trust": {
+    "items": [
+      {
+        "title": "Generous Servings",
+        "desc": "Full plates and full trays, every order."
+      },
+      {
+        "title": "Home-Style Recipes",
+        "desc": "Kapampangan and Filipino classics, cooked the traditional way."
+      },
+      {
+        "title": "Any Occasion",
+        "desc": "From office lunches to family celebrations."
+      },
+      {
+        "title": "Easy Booking",
+        "desc": "Message us on WhatsApp to get a quote."
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "What We Offer",
+    "title": "Catering for every occasion",
+    "subtitle": "Tell us the headcount and the occasion - we'll take care of the rest.",
+    "items": [
+      {
+        "title": "Food Trays",
+        "desc": "Family-size trays of your favorite dishes, ready to serve."
+      },
+      {
+        "title": "Catering Services",
+        "desc": "Full-service catering with setup, buffet lines, and serving staff."
+      },
+      {
+        "title": "Bento Meals & Packed Meals",
+        "desc": "Individually packed meals for meetings, seminars, or giveaways."
+      },
+      {
+        "title": "Corporate Lunch",
+        "desc": "Reliable, on-time meals for the office."
+      },
+      {
+        "title": "Party & Event Catering",
+        "desc": "Birthdays, reunions, and celebrations, big or small."
+      },
+      {
+        "title": "Family Gatherings & Celebrations",
+        "desc": "Home-style comfort food for the people who matter most."
+      },
+      {
+        "title": "Meetings, Seminars & Training Events",
+        "desc": "Coffee-break snacks to full-course meals."
+      },
+      {
+        "title": "Customized Food Orders",
+        "desc": "Have something specific in mind? We'll work it out with you."
+      }
+    ]
+  },
+  "dishes": {
+    "eyebrow": "Crowd Favorites",
+    "title": "A taste of the good old days",
+    "subtitle": "A few of the dishes our guests keep coming back for.",
+    "items": [
+      {
+        "name": "Sipo Egg",
+        "desc": "Shrimp, ham, and quail eggs stir-fried with fresh vegetables.",
+        "tag": "Seafood & Egg"
+      },
+      {
+        "name": "Golden Shanghai Rolls",
+        "desc": "Crispy lumpia shanghai, fried golden and served hot.",
+        "tag": "Appetizer"
+      },
+      {
+        "name": "Beef Lengua",
+        "desc": "Tender ox tongue simmered in a rich, savory sauce.",
+        "tag": "Beef"
+      },
+      {
+        "name": "Signature Fried Chicken",
+        "desc": "Crispy-skinned fried chicken with a squeeze of calamansi.",
+        "tag": "Chicken"
+      },
+      {
+        "name": "Baked Bangus with Salted Egg",
+        "desc": "Milkfish baked and topped with salted egg and vegetables.",
+        "tag": "Seafood"
+      },
+      {
+        "name": "Good Old Days' Pancit",
+        "desc": "Our go-to pancit recipe, loaded with shrimp and fresh veggies.",
+        "tag": "Noodles"
+      }
+    ],
+    "note": "This is only a sample of our menu - message us for the full list and pricing per tray.",
+    "categories": {
+      "mains": "Main dishes",
+      "sides": "Noodles & sides"
+    },
+    "onRequest": "Price on request",
+    "unavailable": "Our menu is being updated."
+  },
+  "about": {
+    "eyebrow": "Our Story",
+    "title": "About Good Old Days by Jason's Kitchen",
+    "paragraphs": [
+      "Good Old Days by Jason's Kitchen started with a simple idea: food should be shared generously, the way it always has been in Kapampangan homes.",
+      "We cook the dishes we grew up with - the ones that show up at reunions, fiestas, and Sunday lunches - and bring them to your event, your office, or your family table.",
+      "Whether it's a tray of pancit for a small gathering or full catering for a hundred guests, we cook every order like it's for our own family."
+    ],
+    "valuesTitle": "What we stand for",
+    "values": [
+      {
+        "title": "Generosity",
+        "desc": "Full servings, no shortcuts."
+      },
+      {
+        "title": "Tradition",
+        "desc": "Recipes rooted in Kapampangan and Filipino home cooking."
+      },
+      {
+        "title": "Warmth",
+        "desc": "Food made to be shared with the people you love."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Get in Touch",
+    "title": "Let's plan your next event",
+    "subtitle": "Reach out for a quote - we're happy to help you plan the menu.",
+    "phoneLabel": "Call or Text",
+    "emailLabel": "Email",
+    "messengerLabel": "Messenger",
+    "whatsappLabel": "WhatsApp",
+    "areaLabel": "Serving",
+    "area": "Pampanga and nearby areas",
+    "tipsTitle": "When you message us, please include:",
+    "tips": [
+      "Date and time of your event",
+      "Number of guests",
+      "Preferred dishes or occasion",
+      "Delivery or pickup location"
+    ],
+    "inquiry": "Hi Good Old Days! I'd like to ask about catering for an event."
+  },
+  "cta": {
+    "title": "Planning an event?",
+    "subtitle": "Let's talk about your menu - big or small, we'd love to cook for you.",
+    "button": "Message Us on WhatsApp"
+  },
+  "footer": {
+    "tagline": "Because we believe in serving generously.",
+    "rights": "All rights reserved.",
+    "staff": "Staff workspace"
+  },
+  "cart": {
+    "title": "Your Order",
+    "empty": "Your order is empty. Tap + on any dish to add it.",
+    "orderButton": "Ask for a quote on WhatsApp",
+    "clearButton": "Clear",
+    "close": "Close order",
+    "add": "Add one {dish}",
+    "remove": "Remove one {dish}",
+    "inOrder": "in your order",
+    "viewOrder": "View order",
+    "messageGreeting": "Hi Good Old Days! I'd like to order:",
+    "messageClosing": "Please send me pricing and availability. Thank you!"
+  },
+  "images": {
+    "hero": "A guest being served at a Good Old Days buffet",
+    "servingLeft": "Servers plating food at a Good Old Days event",
+    "servingRight": "Staff serving guests at the buffet"
+  },
+  "preview": {
+    "title": "Design preview",
+    "notice": "Preview the menu and languages here. Place orders on the live site."
+  },
+  "inquiry": {
+    "name": "Your name",
+    "contact": "Phone or email",
+    "date": "Event date (optional)",
+    "notes": "Order notes (optional)",
+    "notesHint": "Add dietary requests, packing instructions, or pickup details.",
+    "saving": "Sending...",
+    "submit": "Send inquiry",
+    "invalid": "Check the details and available dishes.",
+    "busy": "Please wait before sending another inquiry.",
+    "unavailable": "We could not save your inquiry. Please try again.",
+    "saved": "Inquiry received",
+    "continue": "Continue on WhatsApp"
+  },
+  "journey": {
+    "details": "Order details",
+    "current": "Current status",
+    "updated": "Last updated",
+    "progress": "Order progress",
+    "paidAt": "Payment date",
+    "print": "Print receipt"
+  },
+  "payment": {
+    "review": "Review payment",
+    "summary": "Order summary",
+    "quantity": "Qty",
+    "balance": "Amount due",
+    "quote": "Quoted total",
+    "testMode": "Test mode",
+    "wallet": "Demo wallet",
+    "unavailable": "No payment is due for this order.",
+    "viewReceipt": "View test receipt",
+    "recorded": "Payment amount",
+    "openOrder": "View order",
+    "method": "How would you like to order?",
+    "inquiry": "Send an inquiry and arrange payment with the kitchen",
+    "demo": "Try online payment (demo)",
+    "continue": "Review demo payment",
+    "heading": "Demo checkout",
+    "hint": "Test payment only. No card details or money are collected.",
+    "sample": "Unpriced dishes use a sample price of PHP 100 per unit for this demo.",
+    "pay": "Approve test payment",
+    "pending": "Processing...",
+    "approved": "Test payment approved",
+    "receipt": "Test receipt",
+    "retry": "Review the current amount and try again."
+  },
+  "tracking": {
+    "link": "Track this order",
+    "title": "Order tracking",
+    "service": "Service date",
+    "history": "Status history",
+    "status": {
+      "Inquiry": "Inquiry received",
+      "Confirmed": "Order confirmed",
+      "Preparing": "In preparation",
+      "Completed": "Completed",
+      "Cancelled": "Cancelled"
+    }
+  }
+}

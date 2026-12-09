@@ -1,88 +1,98 @@
 "use client";
-
 import {
   createContext,
   useContext,
-  useEffect,
   useMemo,
-  useState,
+  useSyncExternalStore,
   type ReactNode,
 } from "react";
+import { useMenu } from "@/components/MenuProvider";
 
-interface CartContextValue {
+const key = "gooddays-cart";
+const event = "kitchen-cart-change";
+let fallback: string | null = null;
+function read() {
+  try {
+    return fallback ?? localStorage.getItem(key) ?? "{}";
+  } catch {
+    return fallback ?? "{}";
+  }
+}
+function parse(raw: string): Record<number, number> {
+  try {
+    const data = JSON.parse(raw);
+    if (!data || typeof data !== "object" || Array.isArray(data)) return {};
+    return Object.fromEntries(
+      Object.entries(data).filter((entry): entry is [string, number] => {
+        const [id, q] = entry;
+        return (
+          /^\d+$/.test(id) &&
+          typeof q === "number" &&
+          Number.isInteger(q) &&
+          q > 0 &&
+          q <= 999
+        );
+      }),
+    );
+  } catch {
+    return {};
+  }
+}
+function save(items: Record<number, number>) {
+  const value = JSON.stringify(items);
+  try {
+    localStorage.setItem(key, value);
+    fallback = null;
+  } catch {
+    fallback = value;
+  }
+  window.dispatchEvent(new Event(event));
+}
+function subscribe(notify: () => void) {
+  window.addEventListener("storage", notify);
+  window.addEventListener(event, notify);
+  return () => {
+    window.removeEventListener("storage", notify);
+    window.removeEventListener(event, notify);
+  };
+}
+function change(id: number, delta: number) {
+  const items = parse(read()),
+    next = Math.min(999, (items[id] ?? 0) + delta);
+  if (next <= 0) delete items[id];
+  else items[id] = next;
+  save(items);
+}
+type Cart = {
   items: Record<number, number>;
-  quantity: (dishIndex: number) => number;
-  increment: (dishIndex: number) => void;
-  decrement: (dishIndex: number) => void;
-  totalCount: number;
+  quantity: (id: number) => number;
+  increment: (id: number) => void;
+  decrement: (id: number) => void;
   clear: () => void;
-}
-
-const CartContext = createContext<CartContextValue | null>(null);
-
-const STORAGE_KEY = "gooddays-cart";
-
+  totalCount: number;
+};
+const Context = createContext<Cart | null>(null);
 export function CartProvider({ children }: { children: ReactNode }) {
-  const [items, setItems] = useState<Record<number, number>>({});
-
-  useEffect(() => {
-    try {
-      const stored = window.localStorage.getItem(STORAGE_KEY);
-      if (stored) setItems(JSON.parse(stored));
-    } catch {
-      // ignore
-    }
-  }, []);
-
-  useEffect(() => {
-    try {
-      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(items));
-    } catch {
-      // ignore
-    }
-  }, [items]);
-
-  const increment = (dishIndex: number) => {
-    setItems((prev) => ({ ...prev, [dishIndex]: (prev[dishIndex] ?? 0) + 1 }));
-  };
-
-  const decrement = (dishIndex: number) => {
-    setItems((prev) => {
-      const nextQty = (prev[dishIndex] ?? 0) - 1;
-      const next = { ...prev };
-      if (nextQty <= 0) {
-        delete next[dishIndex];
-      } else {
-        next[dishIndex] = nextQty;
-      }
-      return next;
-    });
-  };
-
-  const clear = () => setItems({});
-
-  const totalCount = useMemo(
-    () => Object.values(items).reduce((sum, qty) => sum + qty, 0),
-    [items]
-  );
-
-  const value = useMemo<CartContextValue>(
-    () => ({
+  const { items: menu } = useMenu();
+  const raw = useSyncExternalStore(subscribe, read, () => "{}");
+  const cart = useMemo<Cart>(() => {
+    const saved = parse(raw);
+    const items = Object.fromEntries(
+      menu.filter((d) => saved[d.id]).map((d) => [d.id, saved[d.id]]),
+    );
+    return {
       items,
-      quantity: (dishIndex: number) => items[dishIndex] ?? 0,
-      increment,
-      decrement,
-      totalCount,
-      clear,
-    }),
-    [items, totalCount]
-  );
-
-  return <CartContext.Provider value={value}>{children}</CartContext.Provider>;
+      quantity: (id) => items[id] ?? 0,
+      increment: (id) => change(id, 1),
+      decrement: (id) => change(id, -1),
+      clear: () => save({}),
+      totalCount: Object.values(items).reduce((a, b) => a + b, 0),
+    };
+  }, [raw, menu]);
+  return <Context.Provider value={cart}>{children}</Context.Provider>;
 }
-
 export function useCart() {
-  const ctx = useContext(CartContext);
-  if (!ctx) throw new Error("useCart must be used within CartProvider");
-  return ctx;
+  const cart = useContext(Context);
+  if (!cart) throw new Error("CartProvider is required");
+  return cart;
 }

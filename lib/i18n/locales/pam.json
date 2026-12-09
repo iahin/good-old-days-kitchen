@@ -1,0 +1,260 @@
+{
+  "nav": {
+    "home": "Bale",
+    "menu": "Menu",
+    "about": "Tungkul kekami",
+    "contact": "Kontak",
+    "cta": "Mag-message",
+    "language": "Amanu"
+  },
+  "brand": {
+    "name": "Good Old Days",
+    "subtitle": "by Jason's Kitchen"
+  },
+  "hero": {
+    "eyebrow": "Catering a manibat king Pampanga",
+    "title": "Lutung bale a Pilipinu, sagana ing balang hain",
+    "quote": "Masagana kaming maghain",
+    "body": "Para king reunion ning pamilya o tangalian king opisina, idala mi king kekayung lamesa ing lutung bale a Kapampangan at Pilipinu. Punu ing balang bandehadu at balang pinggan.",
+    "ctaMenu": "Lawen ing menu",
+    "ctaWhatsapp": "Makipag-chat king WhatsApp"
+  },
+  "trust": {
+    "items": [
+      {
+        "title": "Masaganang hain",
+        "desc": "Punu ing balang pinggan at bandehadu king balang order."
+      },
+      {
+        "title": "Lutung bale",
+        "desc": "Deng paboritung lutung Kapampangan at Pilipinu, anti ing pangalutu da king bale."
+      },
+      {
+        "title": "Para king balang okasyun",
+        "desc": "Manibat king tangalian king opisina angga king handaan ning pamilya."
+      },
+      {
+        "title": "Madaling mag-book",
+        "desc": "Mag-message kayu king WhatsApp ban ikutang ing presyu."
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "Deng serbisyu mi",
+    "title": "Catering para king balang okasyun",
+    "subtitle": "Sabyan yu kekami nung pilan la reng bisita at nanu ing okasyun. Ikami na ing bahala king pamangan.",
+    "items": [
+      {
+        "title": "Pamangan king bandehadu",
+        "desc": "Deng paboritu yung lutu, makabandehadu para king mabilug a pamilya at handa nang ihain."
+      },
+      {
+        "title": "Serbisyu ning catering",
+        "desc": "Kumpletung catering, pati ing setup ning buffet at deng magsilbi karing bisita."
+      },
+      {
+        "title": "Bento at pamangan a makapakete",
+        "desc": "Pamangan a makapakete para king balang bisita king meeting o seminar, o bilang pamye."
+      },
+      {
+        "title": "Tangalian king opisina",
+        "desc": "Tangalian para king opisina a daratang king ustung oras."
+      },
+      {
+        "title": "Catering para kareng handaan",
+        "desc": "Para king kumpleanyus, reunion, at aliwa pang handaan, malati man o maragul."
+      },
+      {
+        "title": "Handaan ning pamilya",
+        "desc": "Lutung bale para kareng pakamalan yu."
+      },
+      {
+        "title": "Pulung, seminar, at training",
+        "desc": "Manibat king merienda angga king kumpletung pamangan."
+      },
+      {
+        "title": "Deng buri yung ipalutu",
+        "desc": "Atin kayung buri a ipalutu? Sabyan yu kekami."
+      }
+    ]
+  },
+  "dishes": {
+    "eyebrow": "Deng paboritu da reng bisita",
+    "title": "Ing lasa ning minunang panaun",
+    "subtitle": "Oreni ing mapilan kareng lutung balik-balikan da reng bisita mi.",
+    "items": [
+      {
+        "name": "Sipo Egg",
+        "desc": "Ginisang paro, ham, ebun ning pugu, at sariwang gule.",
+        "tag": "Seafood at Ebun"
+      },
+      {
+        "name": "Golden Shanghai Rolls",
+        "desc": "Malutung a lumpiang Shanghai, pritu anggang maging kulay gintu. Mapali yang ihain.",
+        "tag": "Pampagana"
+      },
+      {
+        "name": "Beef Lengua",
+        "desc": "Malambut a dila ning baka, makalutu king manyaman a sarsa.",
+        "tag": "Baka"
+      },
+      {
+        "name": "Signature Fried Chicken",
+        "desc": "Pritung manuk a malutung ing balat, atin yang ditak a katas ning kalamunding.",
+        "tag": "Manuk"
+      },
+      {
+        "name": "Baked Bangus with Salted Egg",
+        "desc": "Bangus a linutu king oven, atin yang ebun buru at gule king babo.",
+        "tag": "Seafood"
+      },
+      {
+        "name": "Pancit ning Good Old Days",
+        "desc": "Ing paboritu ming pansit, dakal yang paro at sariwang gule.",
+        "tag": "Pansit"
+      }
+    ],
+    "note": "Mapilan la mu reni kareng lutu mi. Mag-message kayu para king kumpletung menu at presyu ning balang bandehadu.",
+    "categories": {
+      "mains": "Deng pangunahing lutu",
+      "sides": "Pansit at pampagana"
+    },
+    "onRequest": "Ikutang ing presyu",
+    "unavailable": "Aayusan mi pa ing menu."
+  },
+  "about": {
+    "eyebrow": "Ing istorya mi",
+    "title": "Tungkul king Good Old Days by Jason's Kitchen",
+    "paragraphs": [
+      "Ing Good Old Days by Jason's Kitchen migumpisa ya king metung a simpleng paniwala. Masanting ing maghain nang masagana, anti ing ugali kareng baleng Kapampangan.",
+      "Ilutu mi para king handaan yu, opisina yu, o pamilya yu deng pamangan a biasa ming kanen kanitang anak kami, kareng reunion, pista, at tangalian ning Dumingu.",
+      "Metung mang bandehadu ning pansit para king malating handaan o catering para kareng dinalan a bisita, ilutu mi ing balang order a anti mong para king pamilya mi."
+    ],
+    "valuesTitle": "Deng mahalaga kekami",
+    "values": [
+      {
+        "title": "Masaganang hain",
+        "desc": "Masagana ing balang hain. E mi mamadali king pamaglutu."
+      },
+      {
+        "title": "Tradisyun",
+        "desc": "Deng resiping manibat king lutung bale a Kapampangan at Pilipinu."
+      },
+      {
+        "title": "Lugud",
+        "desc": "Pamangan para kekayu at kareng pakamalan yu."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Makipag-ugnayan kekami",
+    "title": "Planwan tamu ing tutuki yung handaan",
+    "subtitle": "Mag-message kayu ban ikutang ing presyu. Malyari tamung mamili kareng lutu para king handaan yu.",
+    "phoneLabel": "Tumawag o mag-text",
+    "emailLabel": "Email",
+    "messengerLabel": "Messenger",
+    "whatsappLabel": "WhatsApp",
+    "areaLabel": "Deng lugal a seserbisyuwan mi",
+    "area": "Pampanga at deng malapit a lugal",
+    "tipsTitle": "Potang mag-message kayu, pakisabi yu rin",
+    "tips": [
+      "Ing aldo at oras ning handaan",
+      "Nung pilan la reng bisita",
+      "Deng lutu a buri yu o ing okasyun",
+      "Ing lugal ning delivery o pickup"
+    ],
+    "inquiry": "Mayap a aldo pu! Buri ku pung ikutang ing catering para king metung a handaan."
+  },
+  "cta": {
+    "title": "Atin kayung planung handaan?",
+    "subtitle": "Pisabyan tamu ing menu yu. Malati man o maragul ing handaan, buri ming maglutu para kekayu.",
+    "button": "Mag-message king WhatsApp"
+  },
+  "footer": {
+    "tagline": "Masagana kaming maghain.",
+    "rights": "Reserbadu la ngan deng karapatan.",
+    "staff": "Para kareng tau king kusina"
+  },
+  "cart": {
+    "title": "Ing order yu",
+    "empty": "Ala pang laman ing order yu. Pindutan ye ing + king siping ning lutung buri yung idagdag.",
+    "orderButton": "Ikutang ing presyu king WhatsApp",
+    "clearButton": "Alisin la ngan",
+    "close": "Isara ing order",
+    "add": "Dagdagan ye ning metung ing {dish}",
+    "remove": "Bawasan ye ning metung ing {dish}",
+    "inOrder": "king order yu",
+    "viewOrder": "Lawen ing order",
+    "messageGreeting": "Mayap a aldo, Good Old Days! Buri ku pung umorder kareni:",
+    "messageClosing": "Magkanu la pu reni? Malyari ku la pung i-order? Dakal a salamat pu!"
+  },
+  "images": {
+    "hero": "Metung a bisita king buffet ning Good Old Days a seserbisyuwan da",
+    "servingLeft": "Deng magsilbi a maghanda ning pamangan king handaan ning Good Old Days",
+    "servingRight": "Deng magsilbi a mamye pamangan kareng bisita king buffet"
+  },
+  "preview": {
+    "title": "Preview ning disenyo",
+    "notice": "Keni yu malawen ing menu at apili ing amanu. King live site kayu malyaring umorder."
+  },
+  "inquiry": {
+    "name": "Ing lagyu yu",
+    "contact": "Telepunu o email",
+    "date": "Petsa ning handaan (opsyonal)",
+    "notes": "Bilin para king order (opsyonal)",
+    "notesHint": "Isulat la deng pamangan a dapat iwasan, ing buri yung pamagbalut, o ing oras ning pamangwang order.",
+    "saving": "Papadala...",
+    "submit": "Ipadala ing kutang",
+    "invalid": "Lawen la pasibayu deng detalye at deng putaheng atiu.",
+    "busy": "Magpanaya pa bayu magpadalang pasibayu.",
+    "unavailable": "E mi asulat ing kutang yu. Subukan ye pasibayu.",
+    "saved": "Metanggap mi ing kutang yu",
+    "continue": "Ituluy king WhatsApp"
+  },
+  "journey": {
+    "details": "Detalye ning order",
+    "current": "Kasalesuyang estado",
+    "updated": "Tauling pamagbayu",
+    "progress": "Progresu ning order",
+    "paidAt": "Petsa ning pamagbayad",
+    "print": "I-print ing resibu"
+  },
+  "payment": {
+    "review": "Lawen ing bayad",
+    "summary": "Buud ning order",
+    "quantity": "Bilang",
+    "balance": "Alagang babayaran",
+    "quote": "Kabuuang presyu",
+    "testMode": "Pagsubuk",
+    "wallet": "Demo wallet",
+    "unavailable": "Ala kayung babayaran para king order a ini.",
+    "viewReceipt": "Lawen ing resibu ning demo",
+    "recorded": "Alagang binayad",
+    "openOrder": "Lawen ing order",
+    "method": "Makananu kayu bisang umorder?",
+    "inquiry": "Magdalang kutang at pisabyan ing bayad king kusina",
+    "demo": "Subukan ing online a pamagbayad (demo)",
+    "continue": "Lawen ing bayad king demo",
+    "heading": "Pamagbayad king demo",
+    "hint": "Pagsubuk mu ini. Ala kayung bayaran at e kailangan ing detalye ning card.",
+    "sample": "King demo, PHP 100 ing halimbawang presyu ning balang putaheng ala pang presyu.",
+    "pay": "Apruban ing bayad king demo",
+    "pending": "Poprosesu...",
+    "approved": "Aprubadu ing bayad king demo",
+    "receipt": "Resibu ning demo",
+    "retry": "Lawen ing alagang babayaran at subukan pasibayu."
+  },
+  "tracking": {
+    "link": "Lawen ing estado ning order",
+    "title": "Estado ning order",
+    "service": "Petsa ning handaan",
+    "history": "Kasalesayan ning order",
+    "status": {
+      "Inquiry": "Metanggap mi ing kutang yu",
+      "Confirmed": "Kumpirmadu na ing order",
+      "Preparing": "Sasadia mi na",
+      "Completed": "Meyari na",
+      "Cancelled": "Mekansela"
+    }
+  }
+}

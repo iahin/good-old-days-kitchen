@@ -1,0 +1,260 @@
+{
+  "nav": {
+    "home": "Home",
+    "menu": "Menu",
+    "about": "Tungkol sa Amin",
+    "contact": "Makipag-ugnayan",
+    "cta": "Magpadala ng mensahe",
+    "language": "Wika"
+  },
+  "brand": {
+    "name": "Good Old Days",
+    "subtitle": "by Jason's Kitchen"
+  },
+  "hero": {
+    "eyebrow": "Catering mula sa Pampanga",
+    "title": "Lutong-bahay na Pilipino, sagana ang bawat hain",
+    "quote": "Naniniwala kami sa masaganang paghahain",
+    "body": "Mula sa mga salu-salo ng pamilya hanggang sa tanghalian sa opisina, hatid ng Good Old Days by Jason's Kitchen ang lutong-bahay na Kapampangan at Pilipino sa inyong hapag. Puno ang bawat bandehado, sagana ang bawat plato.",
+    "ctaMenu": "Tingnan ang mga putahe",
+    "ctaWhatsapp": "Mag-chat sa WhatsApp"
+  },
+  "trust": {
+    "items": [
+      {
+        "title": "Masaganang hain",
+        "desc": "Puno ang bawat plato at bandehado sa bawat order."
+      },
+      {
+        "title": "Lutong-Bahay",
+        "desc": "Mga paboritong putaheng Kapampangan at Pilipino, niluto sa nakagawiang paraan."
+      },
+      {
+        "title": "Kahit Anong Okasyon",
+        "desc": "Para sa tanghalian sa opisina at mga pagdiriwang ng pamilya."
+      },
+      {
+        "title": "Madaling Mag-book",
+        "desc": "Magpadala ng mensahe sa WhatsApp para malaman ang presyo."
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "Mga Serbisyo",
+    "title": "Catering para sa bawat okasyon",
+    "subtitle": "Sabihin lang ninyo kung ano ang okasyon at ilan ang bisita. Kami na ang bahala sa pagkain.",
+    "items": [
+      {
+        "title": "Mga putaheng nakabandehado",
+        "desc": "Mga bandehado ng paborito ninyong ulam, sapat para sa buong pamilya at handa nang ihain."
+      },
+      {
+        "title": "Serbisyo sa catering",
+        "desc": "Kami ang maghahanda ng buffet, mag-aayos ng mesa, at magsisilbi sa mga bisita."
+      },
+      {
+        "title": "Bento at mga pagkaing nakapakete",
+        "desc": "Mga pagkaing nakabalot nang tig-iisa para sa mga pulong, seminar, o pamigay."
+      },
+      {
+        "title": "Tanghalian sa opisina",
+        "desc": "Tanghalian para sa opisina na maaasahan ninyong darating sa oras."
+      },
+      {
+        "title": "Catering para sa mga handaan",
+        "desc": "Para sa kaarawan, reunion, at iba pang pagdiriwang, maliit man o malaki."
+      },
+      {
+        "title": "Mga salu-salo ng pamilya",
+        "desc": "Lutong-bahay para sa inyong mga mahal sa buhay."
+      },
+      {
+        "title": "Mga pulong, seminar, at pagsasanay",
+        "desc": "Mula sa meryenda habang nagpapahinga hanggang sa kumpletong pagkain."
+      },
+      {
+        "title": "Mga espesyal na paluto",
+        "desc": "May gusto ba kayong ipaluto? Pag-usapan natin."
+      }
+    ]
+  },
+  "dishes": {
+    "eyebrow": "Mga paboritong putahe",
+    "title": "Lasa ng magagandang panahon",
+    "subtitle": "Ilan ito sa mga putaheng binabalik-balikan ng aming mga bisita.",
+    "items": [
+      {
+        "name": "Sipo Egg",
+        "desc": "Hipon, ham, at itlog ng pugo na ginisa kasama ang sariwang gulay.",
+        "tag": "Seafood at Itlog"
+      },
+      {
+        "name": "Golden Shanghai Rolls",
+        "desc": "Malutong na lumpiang Shanghai, pinirito hanggang maging ginintuang kayumanggi at inihahain nang mainit.",
+        "tag": "Pampagana"
+      },
+      {
+        "name": "Beef Lengua",
+        "desc": "Dila ng baka na pinakuluan sa malinamnam na sarsa hanggang lumambot.",
+        "tag": "Baka"
+      },
+      {
+        "name": "Signature Fried Chicken",
+        "desc": "Pritong manok na malutong ang balat, na may kaunting katas ng kalamansi.",
+        "tag": "Manok"
+      },
+      {
+        "name": "Baked Bangus with Salted Egg",
+        "desc": "Bangus na niluto sa hurno, na may itlog na maalat at gulay sa ibabaw.",
+        "tag": "Seafood"
+      },
+      {
+        "name": "Pancit ng Good Old Days",
+        "desc": "Ang paborito naming pansit, sagana sa hipon at sariwang gulay.",
+        "tag": "Pansit"
+      }
+    ],
+    "note": "Ilan lamang ito sa aming mga putahe. Magpadala ng mensahe para sa buong menu at presyo ng bawat bandehado.",
+    "categories": {
+      "mains": "Mga pangunahing ulam",
+      "sides": "Pansit at mga pampagana"
+    },
+    "onRequest": "Humingi ng presyo",
+    "unavailable": "Inaayos pa namin ang menu."
+  },
+  "about": {
+    "eyebrow": "Ang aming kuwento",
+    "title": "Tungkol sa Good Old Days by Jason's Kitchen",
+    "paragraphs": [
+      "Nagsimula ang Good Old Days by Jason's Kitchen sa isang simpleng paniniwala. Mas masarap ang pagkain kapag masaganang ibinabahagi, gaya ng nakasanayan sa mga tahanang Kapampangan.",
+      "Inihahanda namin para sa inyong handaan, opisina, o hapag-kainan ang mga putaheng kinalakihan namin sa mga reunion, pista, at tanghalian tuwing Linggo.",
+      "Isang bandehado man ng pansit para sa maliit na salu-salo o buong handaan para sa isang daang bisita, nagluluto kami na para bang sarili naming pamilya ang kakain."
+    ],
+    "valuesTitle": "Ang aming pinaninindigan",
+    "values": [
+      {
+        "title": "Kagandahang-Loob",
+        "desc": "Sagana ang hain at walang minamadali sa pagluluto."
+      },
+      {
+        "title": "Tradisyon",
+        "desc": "Mga resipeng nag-ugat sa lutong-bahay na Kapampangan at Pilipino."
+      },
+      {
+        "title": "Malasakit",
+        "desc": "Pagkaing pinagsasaluhan ng inyong mga mahal sa buhay."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Makipag-ugnayan",
+    "title": "Planuhin natin ang susunod ninyong handaan",
+    "subtitle": "Humingi ng tantiya sa gastos. Tutulungan namin kayong pumili ng mga putahe.",
+    "phoneLabel": "Tumawag o Mag-text",
+    "emailLabel": "Email",
+    "messengerLabel": "Messenger",
+    "whatsappLabel": "WhatsApp",
+    "areaLabel": "Sakop",
+    "area": "Pampanga at mga karatig na lugar",
+    "tipsTitle": "Kapag nagpadala kayo ng mensahe, pakisama ang mga sumusunod",
+    "tips": [
+      "Petsa at oras ng handaan",
+      "Bilang ng mga bisita",
+      "Mga gustong putahe o uri ng okasyon",
+      "Lugar ng paghahatiran o pagkukunan ng order"
+    ],
+    "inquiry": "Magandang araw po! Magtatanong po sana ako tungkol sa catering para sa isang handaan."
+  },
+  "cta": {
+    "title": "May pinaplano ba kayong handaan?",
+    "subtitle": "Pag-usapan natin ang inyong menu. Maliit man o malaki ang handaan, ikalulugod naming magluto para sa inyo.",
+    "button": "Magpadala ng mensahe sa WhatsApp"
+  },
+  "footer": {
+    "tagline": "Naniniwala kami sa masaganang paghahain.",
+    "rights": "Nakalaan ang lahat ng karapatan.",
+    "staff": "Para sa kawani"
+  },
+  "cart": {
+    "title": "Ang inyong order",
+    "empty": "Wala pang laman ang inyong order. Pindutin ang + sa tabi ng putaheng nais ninyong idagdag.",
+    "orderButton": "Magtanong ng presyo sa WhatsApp",
+    "clearButton": "Alisin lahat",
+    "close": "Isara ang order",
+    "add": "Dagdagan ng isa ang {dish}",
+    "remove": "Bawasan ng isa ang {dish}",
+    "inOrder": "sa inyong order",
+    "viewOrder": "Tingnan ang order",
+    "messageGreeting": "Magandang araw, Good Old Days! Gusto ko pong umorder ng mga sumusunod:",
+    "messageClosing": "Magkano po ang mga ito, at alin ang puwedeng maorder? Salamat po!"
+  },
+  "images": {
+    "hero": "Isang bisitang hinahainan sa buffet ng Good Old Days",
+    "servingLeft": "Mga tagapagsilbi na naghahanda ng pagkain sa isang handaan ng Good Old Days",
+    "servingRight": "Mga tagapagsilbi na nag-aasikaso ng mga bisita sa buffet"
+  },
+  "preview": {
+    "title": "Preview ng disenyo",
+    "notice": "Dito ninyo matitingnan ang menu at mapipili ang wika. Sa live na site maaaring umorder."
+  },
+  "inquiry": {
+    "name": "Inyong pangalan",
+    "contact": "Telepono o email",
+    "date": "Petsa ng handaan (opsyonal)",
+    "notes": "Mga bilin sa order (opsyonal)",
+    "notesHint": "Ilagay ang mga pagkaing dapat iwasan, kung paano ibabalot ang order, o ang detalye ng pagkuha.",
+    "saving": "Ipinapadala...",
+    "submit": "Ipadala ang tanong",
+    "invalid": "Suriin ang mga detalye at mga putaheng makukuha.",
+    "busy": "Maghintay muna bago magpadala ulit.",
+    "unavailable": "Hindi naitala ang inyong tanong. Pakisubukan muli.",
+    "saved": "Natanggap ang inyong tanong",
+    "continue": "Magpatuloy sa WhatsApp"
+  },
+  "journey": {
+    "details": "Mga detalye ng order",
+    "current": "Kasalukuyang status",
+    "updated": "Huling pagbabago",
+    "progress": "Progreso ng order",
+    "paidAt": "Petsa ng bayad",
+    "print": "I-print ang resibo"
+  },
+  "payment": {
+    "review": "Suriin ang bayad",
+    "summary": "Buod ng order",
+    "quantity": "Dami",
+    "balance": "Halagang babayaran",
+    "quote": "Kabuuang presyo",
+    "testMode": "Pagsubok",
+    "wallet": "Demo wallet",
+    "unavailable": "Walang kailangang bayaran para sa order na ito.",
+    "viewReceipt": "Tingnan ang resibo ng pagsubok",
+    "recorded": "Halagang binayaran",
+    "openOrder": "Tingnan ang order",
+    "method": "Paano ninyo gustong umorder?",
+    "inquiry": "Magpadala ng tanong at makipag-ayos sa kusina tungkol sa bayad",
+    "demo": "Subukan ang online na pagbabayad (demo)",
+    "continue": "Suriin ang bayad sa demo",
+    "heading": "Pagsubok sa pagbabayad",
+    "hint": "Pagsubok lamang ito. Walang sisingilin at hindi kailangan ang detalye ng card.",
+    "sample": "Sa demo, PHP 100 bawat isa ang halimbawang presyo ng mga pagkaing wala pang presyo.",
+    "pay": "Aprubahan ang pagsubok na bayad",
+    "pending": "Pinoproseso...",
+    "approved": "Naaprubahan ang pagsubok na bayad",
+    "receipt": "Resibo ng pagsubok",
+    "retry": "Suriin ang kasalukuyang halaga at subukan muli."
+  },
+  "tracking": {
+    "link": "Subaybayan ang order",
+    "title": "Pagsubaybay sa order",
+    "service": "Petsa ng handaan",
+    "history": "Mga pagbabago sa status",
+    "status": {
+      "Inquiry": "Natanggap ang inyong tanong",
+      "Confirmed": "Kumpirmado ang order",
+      "Preparing": "Inihahanda na",
+      "Completed": "Natapos na",
+      "Cancelled": "Kinansela"
+    }
+  }
+}

@@ -6,12 +6,19 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "preview:translations": "node scripts/build-preview-translations.mjs",
+    "prebuild": "npm run preview:translations",
+    "test:translations": "node --test scripts/translations.test.mjs",
+    "kitchen:setup": "node --env-file-if-exists=.env.local scripts/setup-kitchen.mjs"
   },
   "dependencies": {
     "next": "16.3.4",
+    "postgres": "^3.4.7",
     "react": "19.2.8",
-    "react-dom": "19.2.8"
+    "react-dom": "19.2.8",
+    "sharp": "0.35.4",
+    "zod": "^4.5.4"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",

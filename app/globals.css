@@ -1,4 +1,7 @@
 @import "tailwindcss";
+@import "../docs/motion.css";
+@import "../docs/language-switch.css";
+@import "../docs/action-motion.css";
 
 :root {
   --cream: #fbf3e6;
@@ -43,3 +46,193 @@ body {
 .text-balance {
   text-wrap: balance;
 }
+
+:root {
+  --ease-settle: cubic-bezier(.2, .75, .25, 1);
+}
+
+:where(a, button):focus-visible {
+  outline: 2px solid var(--maroon);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px var(--paper);
+}
+
+.nav-link {
+  position: relative;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 5px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--amber);
+  transform: scaleX(0);
+  transform-origin: left;
+}
+
+.nav-link[aria-current="page"] {
+  color: var(--maroon);
+}
+
+.nav-link:is([aria-current="page"], :hover, :focus-visible)::after {
+  transform: scaleX(1);
+}
+
+.mobile-navigation {
+  grid-template-rows: 0fr;
+  opacity: 0;
+}
+
+.mobile-navigation[data-open="true"] {
+  grid-template-rows: 1fr;
+  opacity: 1;
+}
+
+.dish-card[data-selected="true"] {
+  border-color: var(--amber);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .page-entry { animation: page-arrive 320ms var(--ease-settle); }
+  .menu-glyph span { transition: transform 260ms var(--ease-settle), opacity 170ms ease; }
+  .quantity-value { animation: quantity-change 370ms var(--ease-settle); }
+  .nav-link::after { transition: transform 200ms var(--ease-settle); }
+  .mobile-navigation {
+    transition: grid-template-rows 230ms var(--ease-settle), opacity 160ms ease;
+  }
+
+  .dish-card {
+    transition: translate 220ms var(--ease-settle), box-shadow 220ms ease, border-color 180ms ease;
+  }
+  .dish-photo { transition: scale 420ms var(--ease-settle); }
+
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .dish-card:hover {
+    translate: 0 -6px;
+    box-shadow: 0 12px 24px -16px rgb(107 31 27 / 45%);
+  }
+  .dish-card:hover .dish-photo { scale: 1.075; }
+}
+
+@keyframes page-arrive {
+  from { opacity: .65; transform: translateY(12px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes quantity-change {
+  from { transform: translateY(9px) scale(.72); }
+  to { transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: 0s !important; }
+}
+
+.menu-glyph {
+  position: relative;
+  width: 19px;
+  height: 2px;
+}
+.menu-glyph span {
+  position: absolute;
+  inset: 0;
+  background: currentColor;
+  border-radius: 2px;
+}
+.menu-glyph span:first-child { transform: translateY(-6px); }
+.menu-glyph span:last-child { transform: translateY(6px); }
+[aria-expanded="true"] .menu-glyph span:first-child { transform: rotate(45deg); }
+[aria-expanded="true"] .menu-glyph span:nth-child(2) { opacity: 0; }
+[aria-expanded="true"] .menu-glyph span:last-child { transform: rotate(-45deg); }
+
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .site-header::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 -1px;
+      height: 2px;
+      background: var(--amber);
+      transform-origin: left;
+      animation: reading-progress linear both;
+      animation-timeline: scroll(root);
+    }
+  }
+}
+@keyframes reading-progress {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+.order-launcher { min-inline-size: 10.75rem; }
+@media (max-width: 26rem) {
+  .site-header .brand-wordmark { display: none; }
+  .order-launcher { min-inline-size: 9.5rem; }
+}
+
+.inquiry-form { display:grid; gap:.75rem; padding:1rem 1.5rem 2rem; }
+.inquiry-form label { display:grid; gap:.3rem; font-size:.875rem; }
+.inquiry-form :is(input, textarea) { border:1px solid var(--line); background:white; padding:.6rem; border-radius:.5rem; }
+
+/* The kitchen ticket and the customer receipt share the same progress markers. */
+.order-progress {
+  --progress-accent: var(--accent, var(--color-maroon, #87382d));
+  list-style: none;
+  padding: 0;
+  margin: 1.1rem 0;
+}
+.order-progress li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.25rem minmax(0, 1fr);
+  gap: .65rem;
+  align-items: start;
+  color: #685f56;
+  font-size: .875rem;
+  line-height: 1.4rem;
+}
+.order-progress li + li { padding-top: .55rem; }
+.order-progress li + li::before {
+  content: "";
+  position: absolute;
+  left: .59rem;
+  top: -.25rem;
+  height: .95rem;
+  border-left: 1px solid #c9c0b1;
+}
+.progress-dot {
+  z-index: 1;
+  width: 1rem;
+  height: 1rem;
+  margin: .17rem auto;
+  display: grid;
+  place-items: center;
+  border: 1px solid #afa597;
+  border-radius: 50%;
+  background: var(--work-surface, var(--color-paper, #fffdf9));
+  font: bold .69rem/1 sans-serif;
+}
+.order-progress [data-state="done"] .progress-dot { background: #e6eddf; border-color: #a6b79a; color: #38582d; }
+.order-progress [aria-current="step"] { color: var(--progress-accent); font-weight: 700; }
+.order-progress [aria-current="step"] .progress-dot { border: 4px solid var(--progress-accent); }
+.order-progress [data-cancelled] .progress-dot { background: var(--progress-accent); color: white; border-width: 1px; }
+@media (prefers-reduced-motion: no-preference) {
+  .order-progress [aria-current="step"] .progress-dot { animation: progress-arrival .24s ease-out; }
+  @keyframes progress-arrival { from { transform: scale(.75); } to { transform: scale(1); } }
+}
+.order-notes-field { display: grid; gap: .45rem; min-width: 0; }
+.order-notes-field textarea { width: 100%; resize: vertical; line-height: 1.5; }
+.notes-guidance { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; font-size: .8rem; color: #685f56; }
+.notes-guidance small { font-size: inherit; }
+.notes-guidance small:last-child { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.inquiry-form > button { justify-self: end; }
+
+.checkout-options { display: grid; gap: .4rem; }
+.checkout-options legend { margin-bottom: .45rem; font-weight: 600; font-size: .9rem; }
+.inquiry-form .checkout-options label { display: flex; align-items: center; gap: .65rem; padding: .65rem .8rem; border: 1px solid var(--color-line); border-radius: .65rem; cursor: pointer; }
+.checkout-options label:has(:checked) { background: var(--color-cream); border-color: var(--color-maroon); }
+.checkout-options input { accent-color: var(--color-maroon); }

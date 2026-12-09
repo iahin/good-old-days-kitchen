@@ -1,0 +1,677 @@
+/* New orders stay in the header inbox until a staff member opens it. */
+.arrival-inbox {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.inbox-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 550;
+  color: #655b50;
+}
+.inbox-live i,
+.ticket-stage i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.inbox-live[data-live="true"] {
+  color: #4f6847;
+}
+.inbox-trigger,
+.office-icon-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px;
+  min-height: 40px;
+  border-radius: 9px;
+  color: var(--work-text);
+}
+.inbox-trigger {
+  gap: 5px;
+  padding: 0 10px;
+  border: 1px solid var(--work-rule);
+  background: var(--work-surface);
+}
+.inbox-trigger b {
+  border-radius: 5px;
+  background: var(--wine);
+  color: white;
+  min-width: 17px;
+  padding: 2px 4px;
+  font-size: 10px;
+  line-height: 1.3;
+  font-variant-numeric: tabular-nums;
+}
+.inbox-trigger[aria-expanded="true"],
+.office-icon-action:hover {
+  background: color-mix(in srgb, var(--accent) 8%, var(--work-surface));
+  color: var(--wine);
+}
+.inbox-panel {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 12px);
+  z-index: 12;
+  width: min(355px, calc(100vw - 24px));
+  overflow: hidden;
+  border: 1px solid var(--work-rule);
+  border-radius: 13px;
+  background: var(--work-surface);
+  box-shadow:
+    0 8px 18px #34251412,
+    0 20px 54px #3425141f;
+  color: var(--work-text);
+  text-align: left;
+}
+.inbox-panel > header,
+.inbox-panel > footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px 15px;
+}
+.office-shell .inbox-panel h2 {
+  font:
+    650 15px/1.3 var(--font-inter),
+    sans-serif;
+  letter-spacing: -0.02em;
+  color: var(--work-text);
+}
+.inbox-panel header p,
+.inbox-entry small,
+.inbox-empty {
+  font-size: 12px;
+  color: var(--muted);
+}
+.inbox-entries {
+  max-height: min(380px, 46dvh);
+  overflow: auto;
+  overscroll-behavior: contain;
+  border-block: 1px solid var(--work-rule);
+}
+.inbox-entry {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr) 16px;
+  align-items: center;
+  gap: 10px;
+  min-height: 62px;
+  padding: 8px 16px;
+  color: inherit;
+}
+.inbox-entry + .inbox-entry {
+  border-top: 1px solid var(--work-rule);
+}
+.inbox-entry:is(:hover, :focus-visible) {
+  background: var(--work-canvas);
+}
+.inbox-entry > svg {
+  width: 15px;
+  color: var(--muted);
+}
+.inbox-entry strong,
+.inbox-entry small {
+  display: block;
+  overflow-wrap: anywhere;
+}
+.inbox-entry strong {
+  font-size: 13px;
+  font-weight: 600;
+}
+.inbox-mark {
+  display: grid;
+  place-items: center;
+  width: 33px;
+  height: 33px;
+  border-radius: 9px;
+  background: var(--work-canvas);
+  color: var(--muted);
+}
+.inbox-entry[data-unread="true"] .inbox-mark {
+  background: color-mix(in srgb, var(--accent) 11%, var(--work-surface));
+  color: var(--accent);
+}
+.inbox-empty {
+  margin: 0;
+  padding: 20px 16px;
+}
+.inbox-panel footer {
+  padding: 5px 14px;
+}
+.inbox-panel footer :is(a, button),
+.inbox-empty button {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 38px;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 600;
+}
+.inbox-panel footer > :last-child {
+  margin-left: auto;
+}
+.inbox-panel footer svg {
+  width: 14px;
+}
+/* Order identity and the kitchen ticket */
+.office-shell .office-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 34px;
+  margin-bottom: 8px;
+  padding: 0 4px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+}
+.office-back svg {
+  width: 15px;
+}
+.office-shell .office-back:hover {
+  color: var(--accent);
+}
+.ticket-masthead {
+  border-bottom: 1px solid var(--work-rule);
+  padding: 2px 0 17px;
+}
+.ticket-id,
+.ticket-title,
+.ticket-section-title,
+.tracking-caption {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.ticket-id > span:first-child {
+  font:
+    600 12px/1.4 var(--font-inter),
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+.ticket-title,
+.ticket-section-title {
+  justify-content: space-between;
+}
+.ticket-title {
+  margin-top: 8px;
+}
+.ticket-title h1 {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.ticket-title .office-form {
+  flex: none;
+}
+.ticket-stage {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border-radius: 20px;
+  background: #f6ebd6;
+  color: #805418;
+  padding: 3px 9px;
+  font-size: 11px;
+  font-weight: 650;
+}
+.ticket-stage[data-stage="Confirmed"] {
+  background: #e6eaf4;
+  color: #415781;
+}
+.ticket-stage[data-stage="Preparing"] {
+  background: #f7e3c8;
+  color: #86501d;
+}
+.ticket-stage[data-stage="Completed"] {
+  background: #e5efdf;
+  color: #416139;
+}
+.ticket-stage[data-stage="Cancelled"] {
+  background: #ebe6e3;
+  color: #715853;
+}
+.ticket-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(270px, 0.9fr);
+  align-items: start;
+  gap: clamp(12px, 1.6vw, 23px);
+}
+.ticket-main,
+.ticket-side {
+  min-width: 0;
+  display: grid;
+  gap: 15px;
+}
+.ticket-order,
+.ticket-ingredients,
+.ticket-tracking {
+  overflow: hidden;
+  min-width: 0;
+  border: 1px solid var(--work-rule);
+  border-radius: 12px;
+  background: var(--work-surface);
+}
+.ticket-facts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  background: color-mix(in srgb, var(--work-canvas) 65%, var(--work-surface));
+  border-bottom: 1px solid var(--work-rule);
+  padding: 15px 20px;
+}
+.ticket-facts dt,
+.payment-breakdown dt,
+.ticket-section-title > span {
+  font-size: 12px;
+  color: var(--muted);
+}
+.ticket-facts dd {
+  font-size: 13px;
+  font-weight: 600;
+  margin: 3px 0 0;
+  overflow-wrap: anywhere;
+}
+.ticket-facts a {
+  color: var(--wine);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--accent) 35%, transparent);
+  text-underline-offset: 3px;
+}
+.ticket-section-title {
+  padding: 19px 20px 7px;
+}
+.office-shell .ticket-section-title h2,
+.office-shell .ticket-ingredients h2,
+.office-shell .order-payments h2,
+.office-shell .tracking-caption h2 {
+  font-size: 21px;
+  line-height: 1.2;
+}
+.ticket-lines {
+  list-style: none;
+  margin: 0;
+  padding: 0 20px 8px;
+}
+.ticket-lines li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+}
+.ticket-lines li + li,
+.ingredient-line + .ingredient-line {
+  border-top: 1px solid var(--work-rule);
+}
+.ticket-thumb {
+  width: 44px;
+  height: 44px;
+  flex: none;
+  border-radius: 9px;
+  overflow: hidden;
+  background: var(--work-canvas);
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+}
+.ticket-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.ticket-lines strong {
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.ticket-qty {
+  flex: none;
+  margin-left: auto;
+  text-align: right;
+  font-size: 13px;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+.ticket-qty > span {
+  color: var(--muted);
+  font-weight: 400;
+}
+.ticket-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  padding: 13px 20px;
+  border-top: 1px solid var(--work-rule);
+  background: #faf7ed;
+}
+.ticket-note > svg {
+  color: #866c44;
+  flex: none;
+  margin-top: 1px;
+}
+.office-shell .ticket-note h3 {
+  font:
+    650 12px var(--font-inter),
+    sans-serif;
+  color: #63543d;
+}
+.ticket-note p {
+  margin: 3px 0 0;
+  font-size: 13px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}
+.ticket-ingredients,
+.ticket-side > .order-payments,
+.ticket-tracking {
+  padding: 18px 20px;
+}
+.ticket-ingredients h2 {
+  margin-bottom: 10px;
+}
+.ingredient-line {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 0;
+  font-size: 13px;
+}
+.ingredient-line a,
+.ticket-ingredients .workflow-row a {
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  flex: none;
+  padding: 6px 0;
+}
+.payment-breakdown {
+  margin: 12px 0 15px;
+}
+.payment-breakdown > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin: 7px 0;
+}
+.payment-breakdown dd {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.payment-breakdown .payment-balance {
+  display: grid;
+  gap: 3px;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--accent) 6%, var(--work-surface));
+}
+.payment-balance dd {
+  font:
+    550 clamp(23px, 2.4vw, 33px)/1.1 var(--font-fraunces),
+    Georgia,
+    serif;
+  color: var(--wine);
+  letter-spacing: -0.035em;
+  overflow-wrap: anywhere;
+}
+.order-payments .record-payment {
+  width: 100%;
+  min-height: 38px;
+}
+.tracking-caption {
+  gap: 8px;
+  color: var(--wine);
+}
+.tracking-controls {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  isolation: isolate;
+  margin-top: 14px;
+  border: 1px solid var(--work-rule);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.tracking-controls :is(a, button) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 40px;
+  padding: 7px 5px;
+  color: var(--work-text);
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.tracking-controls svg {
+  width: 15px;
+  height: 15px;
+}
+.tracking-controls button {
+  border-left: 1px solid var(--work-rule);
+  background: var(--work-canvas);
+  color: var(--accent);
+}
+.tracking-controls :is(a, button):hover {
+  background: color-mix(in srgb, var(--accent) 8%, var(--work-surface));
+}
+.tracking-controls :focus-visible {
+  outline-offset: -3px;
+}
+.tracking-controls [data-copied="true"] {
+  color: #40663d;
+  background: #edf3e7;
+}
+.tracking-fallback {
+  display: grid;
+  gap: 4px;
+  margin-top: 10px;
+  font-size: 12px;
+}
+.ticket-history {
+  margin-top: 16px;
+  list-style: none;
+  padding: 0;
+}
+.ticket-history li {
+  position: relative;
+  padding: 0 0 15px 18px;
+  margin-left: 3px;
+  border-left: 1px solid var(--work-rule);
+}
+.ticket-history li::before {
+  content: "";
+  position: absolute;
+  top: 5px;
+  left: -3.5px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+.ticket-history li:last-child {
+  border-left-color: transparent;
+  padding-bottom: 0;
+}
+.ticket-history :is(strong, small) {
+  display: block;
+  overflow-wrap: anywhere;
+}
+.ticket-history strong {
+  font-size: 13px;
+}
+.office-shell .office-button,
+.office-shell .office-secondary,
+.inbox-trigger,
+.view-settings {
+  font-weight: 600;
+}
+.office-shell :is(.office-secondary, .view-settings, .columns-button):hover {
+  border-color: color-mix(in srgb, var(--accent) 44%, var(--work-rule));
+  background: color-mix(in srgb, var(--accent) 4%, var(--work-surface));
+}
+.office-shell
+  :is(.order-view a, .order-stages a, .pref-options button):focus-visible {
+  outline-offset: 2px;
+}
+.office-shell .order-edit > summary {
+  padding-block: 4px;
+}
+@media (min-width: 851px) and (max-width: 1120px) {
+  .ticket-layout {
+    grid-template-columns: minmax(0, 1.4fr) minmax(230px, 0.9fr);
+  }
+  .ticket-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .ticket-facts > dl:last-child {
+    grid-column: 1/-1;
+  }
+}
+@media (max-width: 720px) {
+  .ticket-layout {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .ticket-main,
+  .ticket-side {
+    display: contents;
+  }
+  .ticket-order {
+    order: 1;
+  }
+  .order-payments {
+    order: 2;
+  }
+  .ticket-tracking {
+    order: 3;
+  }
+  .ticket-ingredients {
+    order: 4;
+  }
+  .arrival-inbox {
+    position: static;
+    gap: 5px;
+  }
+  .inbox-panel {
+    position: absolute;
+    right: 10px;
+    top: calc(100% + 4px);
+  }
+  .ticket-facts {
+    gap: 10px;
+    padding: 13px 15px;
+  }
+  .ticket-lines {
+    padding-inline: 15px;
+  }
+  .ticket-section-title,
+  .ticket-ingredients,
+  .ticket-tracking,
+  .ticket-side > .order-payments {
+    padding-inline: 15px;
+  }
+}
+@media (max-width: 460px) {
+  .ticket-title {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .ticket-title .office-form,
+  .ticket-title .office-button {
+    width: 100%;
+  }
+  .ticket-facts {
+    grid-template-columns: 1fr 1fr;
+  }
+  .ticket-facts dl:nth-child(2) {
+    grid-column: 1/-1;
+    grid-row: 2;
+  }
+  .ticket-note {
+    padding-inline: 15px;
+  }
+  .inbox-live {
+    font-size: 11px;
+  }
+  .ticket-tracking .tracking-controls :is(a, button) {
+    min-height: 44px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .inbox-panel {
+    animation: inbox-open 0.18s ease-out;
+    transform-origin: top right;
+  }
+  .inbox-trigger b {
+    animation: quantity-change 0.25s ease-out;
+  }
+  .tracking-controls :is(a, button),
+  .inbox-entry,
+  .inbox-trigger {
+    transition:
+      background 0.16s,
+      color 0.16s;
+  }
+}
+@keyframes inbox-open {
+  from {
+    transform: translateY(-5px) scale(0.985);
+  }
+  to {
+    transform: none;
+  }
+}
+
+.office-lines .line-actions {
+  justify-content: flex-end;
+}
+.office-line > button {
+  margin-inline-start: auto;
+}
+.office-group > .order-notes-field > label {
+  font:
+    600 1.2rem/1.3 var(--font-display, Georgia),
+    serif;
+  color: var(--wine);
+}
+.order-edit > summary {
+  width: fit-content;
+  margin-inline-start: auto;
+}
+@media (max-width: 620px) {
+  .office-form .form-actions.editor-actions {
+    display: flex;
+    justify-content: flex-end;
+  }
+  .office-form .form-actions.editor-actions > * {
+    width: auto;
+  }
+}
+
+.email-previews { overflow-wrap: anywhere; }
+.email-previews > p, .email-previews details > p { margin-block: .55rem; font-size: .85rem; color: var(--muted); }
+.email-previews details { padding-block: .7rem; border-top: 1px solid var(--work-rule); }
+.email-previews summary { cursor: pointer; }
+.email-previews summary small { display: block; margin-top: .15rem; }
+.email-previews .email-copy { white-space: pre-wrap; line-height: 1.55; font-size: .9rem; }
+.email-previews .office-secondary { display: flex; width: fit-content; margin: .65rem 0 0 auto; }

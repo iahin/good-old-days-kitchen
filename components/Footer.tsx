@@ -11,9 +11,9 @@ export function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-line bg-paper">
+    <footer data-language-content className="border-t border-line bg-paper">
       <div className="mx-auto max-w-6xl px-5 py-12 sm:px-8">
-        <div className="flex flex-col gap-10 sm:flex-row sm:justify-between">
+        <div className="flex flex-col gap-10 md:flex-row md:justify-between">
           <div className="max-w-sm">
             <Logo />
             <p className="mt-4 font-display text-lg italic text-ink-soft">
@@ -21,7 +21,7 @@ export function Footer() {
             </p>
           </div>
 
-          <div className="grid grid-cols-2 gap-10 sm:gap-16">
+          <div className="grid gap-6 min-[440px]:grid-cols-[auto_auto] min-[440px]:gap-10 lg:gap-16">
             <div>
               <h3 className="text-xs font-semibold uppercase tracking-[0.16em] text-amber">
                 {t.nav.menu}
@@ -56,7 +56,7 @@ export function Footer() {
 
         <div className="mt-10 flex flex-col gap-2 border-t border-line pt-6 text-xs text-ink-soft sm:flex-row sm:items-center sm:justify-between">
           <p>&copy; {year} {SITE.name}. {t.footer.rights}</p>
-          <p>{t.footer.tagline}</p>
+          <Link className="underline underline-offset-4 hover:text-maroon" href="/admin">{t.footer.staff}</Link>
         </div>
       </div>
     </footer>
