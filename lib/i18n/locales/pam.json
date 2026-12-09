@@ -198,6 +198,7 @@
     "notice": "Keni yu malawen ing menu at apili ing amanu. King live site kayu malyaring umorder."
   },
   "inquiry": {
+    "prototype": "Para king pagsubuk mu. Gumamit kayung halimbawang lagyu, kontak, at bilin. Akit da reng aliwang tester deng order a reni.",
     "name": "Ing lagyu yu",
     "contact": "Telepunu o email",
     "date": "Petsa ning handaan (opsyonal)",

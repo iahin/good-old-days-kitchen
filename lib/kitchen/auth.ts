@@ -5,6 +5,9 @@ import { redirect } from "next/navigation";
 import { createHash, randomBytes } from "node:crypto";
 import { database } from "./db";
 
+export const prototypeStaffEmail = "prototype@example.invalid";
+export const prototypeMode = () => process.env.KITCHEN_PROTOTYPE === "1";
+
 export const sessionName = "kitchen_staff";
 export const digest = (value: string) =>
   createHash("sha256").update(value).digest("hex");
@@ -40,6 +43,7 @@ export const currentStaff = cache(
       { id: string; email: string }[]
     >`select s.id,s.email from kitchen.staff s
     join kitchen.sessions k on k.staff_id=s.id where k.token_hash=${digest(token)} and k.expires_at>now()`;
+    if (staff?.email === prototypeStaffEmail && !prototypeMode()) return null;
     return staff ?? null;
   },
 );

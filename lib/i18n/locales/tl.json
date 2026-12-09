@@ -198,6 +198,7 @@
     "notice": "Dito ninyo matitingnan ang menu at mapipili ang wika. Sa live na site maaaring umorder."
   },
   "inquiry": {
+    "prototype": "Para sa pagsubok lamang. Gumamit ng halimbawang pangalan, detalye ng kontak, at bilin. Makikita ng ibang tester ang mga order na ito.",
     "name": "Inyong pangalan",
     "contact": "Telepono o email",
     "date": "Petsa ng handaan (opsyonal)",

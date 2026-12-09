@@ -15,6 +15,8 @@ Use Node.js 22 or later. Install the locked dependencies with `npm ci`, then run
 
 For this computer’s local test, `.env.local` contains `KITCHEN_LOCAL_TEST_ACCESS=1`. Use a loopback database and bind the preview to loopback, for example `npm run dev -- --hostname 127.0.0.1`. Both `/admin` and `/admin/sign-in` open the dashboard directly. Remove this setting and restart to test staff authentication. Keep the test server private. The bypass is disabled on Netlify and Vercel.
 
+On a dedicated sample database, set `KITCHEN_PROTOTYPE=1` during setup and on the host to enable one-button demo login. Visitors share the sample workspace and can change its records. Use a separate database for real customers.
+
 ## Daily operations
 
 | Screen | Workflow |

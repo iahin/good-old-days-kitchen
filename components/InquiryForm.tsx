@@ -1,6 +1,7 @@
 "use client";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
+import { useMenu } from "./MenuProvider";
 import { OrderNotesField } from "./OrderNotesField";
 import { sendInquiry } from "@/app/inquiries";
 import { useLanguage } from "@/lib/i18n";
@@ -17,6 +18,7 @@ export function InquiryForm({
   onSaved: (href: string, id: string, tracking: string) => void;
 }) {
   const { t } = useLanguage();
+  const { prototype } = useMenu();
   const router = useRouter();
   const [method, setMethod] = useState("inquiry");
   const [busy, setBusy] = useState(false);
@@ -83,13 +85,27 @@ export function InquiryForm({
         }
       }}
     >
+      {prototype && (
+        <p className="rounded-lg bg-cream p-3 text-sm">{t.inquiry.prototype}</p>
+      )}
       <label>
         {t.inquiry.name}
-        <input name="customer" required autoComplete="name" maxLength={120} />
+        <input
+          name="customer"
+          required
+          defaultValue={prototype ? "Sample customer" : undefined}
+          autoComplete={prototype ? "off" : "name"}
+          maxLength={120}
+        />
       </label>
       <label>
         {t.inquiry.contact}
-        <input name="contact" required maxLength={160} />
+        <input
+          name="contact"
+          required
+          defaultValue={prototype ? "customer@example.invalid" : undefined}
+          maxLength={160}
+        />
       </label>
       <label>
         {t.inquiry.date}

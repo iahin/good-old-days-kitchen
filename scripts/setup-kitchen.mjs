@@ -68,6 +68,9 @@ try {
       await tx`insert into kitchen.menu (id,category,copy,image,published) values
         (${dish.id},${dish.category},${tx.json(dish.copy)},${dish.image},true) on conflict (id) do nothing`;
     }
+    if (process.env.KITCHEN_PROTOTYPE === "1") {
+      await tx`insert into kitchen.staff(email,password_hash) values ('prototype@example.invalid','disabled') on conflict (email) do nothing`;
+    }
     if (email) {
       const hash = await hashPassword(password);
       const [staff] =

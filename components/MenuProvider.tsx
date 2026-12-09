@@ -4,18 +4,21 @@ import type { MenuItem } from "@/lib/kitchen/model";
 const MenuContext = createContext<{
   items: MenuItem[];
   tracked: boolean;
+  prototype: boolean;
 } | null>(null);
 export function MenuProvider({
   items,
   tracked,
+  prototype,
   children,
 }: {
   items: MenuItem[];
   tracked: boolean;
+  prototype: boolean;
   children: ReactNode;
 }) {
   return (
-    <MenuContext.Provider value={{ items, tracked }}>
+    <MenuContext.Provider value={{ items, tracked, prototype }}>
       {children}
     </MenuContext.Provider>
   );

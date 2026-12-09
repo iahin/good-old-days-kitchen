@@ -198,6 +198,7 @@
     "notice": "Preview the menu and languages here. Place orders on the live site."
   },
   "inquiry": {
+    "prototype": "Shared prototype. Use sample names, contact details, and notes. Other testers can view these orders.",
     "name": "Your name",
     "contact": "Phone or email",
     "date": "Event date (optional)",

@@ -16,7 +16,11 @@ export default async function Storefront({
   const items = await publicMenu();
   return (
     <LanguageProvider>
-      <MenuProvider items={items} tracked={Boolean(process.env.DATABASE_URL)}>
+      <MenuProvider
+        prototype={process.env.KITCHEN_PROTOTYPE === "1"}
+        items={items}
+        tracked={Boolean(process.env.DATABASE_URL)}
+      >
         <CartProvider>
           <Navbar />
           <main className="flex-1">{children}</main>
